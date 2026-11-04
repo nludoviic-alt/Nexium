@@ -3182,101 +3182,101 @@ function OverviewTab({
       </section>
 
       {/* KPI Cards */}
-      <section className="shrink-0 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 font-mono">
-        <article className="admin-card-indigo p-3.5 sm:p-4 space-y-1.5 rounded-2xl shadow-sm">
+      <section className="shrink-0 grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-2 sm:gap-3 font-mono">
+        <article className="admin-card-indigo p-2.5 sm:p-4 space-y-1 sm:space-y-1.5 rounded-xl sm:rounded-2xl shadow-sm">
           <div className="flex items-center justify-between">
-            <span className="text-xs font-bold uppercase tracking-wider text-slate-300">SOLDE TOTAL</span>
-            <div className="grid size-8 place-items-center rounded-xl bg-indigo-500/15 text-indigo-300 border border-indigo-500/30">
-              <Wallet className="size-4" />
+            <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-slate-300 truncate">SOLDE TOTAL</span>
+            <div className="grid size-6 sm:size-8 place-items-center rounded-lg sm:rounded-xl bg-indigo-500/15 text-indigo-300 border border-indigo-500/30 shrink-0">
+              <Wallet className="size-3.5 sm:size-4" />
             </div>
           </div>
-          <p className="text-xl sm:text-2xl font-black text-white">
+          <p className="text-base sm:text-xl lg:text-2xl font-black text-white truncate">
             ${(balance + bonus + totalGains).toLocaleString("fr-FR", { minimumFractionDigits: 2 })}
           </p>
-          <div className="flex items-center justify-between text-xs pt-1.5 border-t border-indigo-500/20 font-sans">
+          <div className="flex items-center justify-between text-[10px] sm:text-xs pt-1 sm:pt-1.5 border-t border-indigo-500/20 font-sans">
             <span className="text-slate-400">Cash</span>
             <span className="font-mono font-bold text-white">${balance.toLocaleString("fr-FR", { minimumFractionDigits: 2 })}</span>
           </div>
         </article>
 
-        <article className="admin-card-amber p-3.5 sm:p-4 space-y-1.5 rounded-2xl shadow-sm">
+        <article className="admin-card-amber p-2.5 sm:p-4 space-y-1 sm:space-y-1.5 rounded-xl sm:rounded-2xl shadow-sm">
           <div className="flex items-center justify-between">
-            <span className="text-xs font-bold uppercase tracking-wider text-slate-300">BONUS CRÉDITÉ</span>
-            <div className="grid size-8 place-items-center rounded-xl bg-amber-500/15 text-amber-300 border border-amber-500/30">
-              <Gift className="size-4" />
+            <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-slate-300 truncate">BONUS CRÉDITÉ</span>
+            <div className="grid size-6 sm:size-8 place-items-center rounded-lg sm:rounded-xl bg-amber-500/15 text-amber-300 border border-amber-500/30 shrink-0">
+              <Gift className="size-3.5 sm:size-4" />
             </div>
           </div>
-          <p className="text-xl sm:text-2xl font-black text-amber-300">
+          <p className="text-base sm:text-xl lg:text-2xl font-black text-amber-300 truncate">
             ${bonus.toLocaleString("fr-FR", { minimumFractionDigits: 2 })}
           </p>
-          <div className="flex items-center justify-between text-xs pt-1.5 border-t border-amber-500/20 font-sans">
+          <div className="flex items-center justify-between text-[10px] sm:text-xs pt-1 sm:pt-1.5 border-t border-amber-500/20 font-sans">
             <span className="text-slate-400">Statut</span>
             <span className="font-mono font-bold text-white">{bonus > 0 ? "Actif" : "Aucun"}</span>
           </div>
         </article>
 
-        <article className="admin-card-emerald p-3.5 sm:p-4 space-y-1.5 rounded-2xl shadow-sm">
+        <article className="admin-card-emerald p-2.5 sm:p-4 space-y-1 sm:space-y-1.5 rounded-xl sm:rounded-2xl shadow-sm">
           <div className="flex items-center justify-between">
-            <span className="text-xs font-bold uppercase tracking-wider text-slate-300">EQUITY (VALEUR)</span>
-            <div className="grid size-8 place-items-center rounded-xl bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
-              <Wallet className="size-4" />
+            <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-slate-300 truncate">EQUITY (VALEUR)</span>
+            <div className="grid size-6 sm:size-8 place-items-center rounded-lg sm:rounded-xl bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 shrink-0">
+              <Wallet className="size-3.5 sm:size-4" />
             </div>
           </div>
-          <p className="text-xl sm:text-2xl font-black text-emerald-400">
+          <p className="text-base sm:text-xl lg:text-2xl font-black text-emerald-400 truncate">
             ${(balance + bonus + totalGains + totalOpenPnl).toLocaleString("fr-FR", { minimumFractionDigits: 2 })}
           </p>
-          <div className="flex items-center justify-between text-xs pt-1.5 border-t border-emerald-500/20 font-sans">
-            <span className="text-slate-400">Total Disponible</span>
+          <div className="flex items-center justify-between text-[10px] sm:text-xs pt-1 sm:pt-1.5 border-t border-emerald-500/20 font-sans">
+            <span className="text-slate-400">Dispo</span>
             <span className="font-mono font-bold text-white">${(balance + bonus + totalGains).toLocaleString("fr-FR", { minimumFractionDigits: 2 })}</span>
           </div>
         </article>
 
-        <article className={`p-3.5 sm:p-4 space-y-1.5 rounded-2xl shadow-sm ${totalOpenPnl >= 0 ? "admin-card-indigo" : "admin-card border-rose-500/30 bg-gradient-to-b from-[#261217]/95 to-[#17090d]/98"}`}>
+        <article className={`p-2.5 sm:p-4 space-y-1 sm:space-y-1.5 rounded-xl sm:rounded-2xl shadow-sm ${totalOpenPnl >= 0 ? "admin-card-indigo" : "admin-card border-rose-500/30 bg-gradient-to-b from-[#261217]/95 to-[#17090d]/98"}`}>
           <div className="flex items-center justify-between">
-            <span className="text-xs font-bold uppercase tracking-wider text-slate-300">P&L LATENT</span>
-            <div className={`grid size-8 place-items-center rounded-xl ${totalOpenPnl >= 0 ? "bg-indigo-500/15 text-indigo-300 border border-indigo-500/30" : "bg-rose-500/15 text-rose-400 border border-rose-500/30"}`}>
-              <TrendingUp className="size-4" />
+            <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-slate-300 truncate">P&L LATENT</span>
+            <div className={`grid size-6 sm:size-8 place-items-center rounded-lg sm:rounded-xl shrink-0 ${totalOpenPnl >= 0 ? "bg-indigo-500/15 text-indigo-300 border border-indigo-500/30" : "bg-rose-500/15 text-rose-400 border border-rose-500/30"}`}>
+              <TrendingUp className="size-3.5 sm:size-4" />
             </div>
           </div>
           <p
-            className={`text-xl sm:text-2xl font-black ${
+            className={`text-base sm:text-xl lg:text-2xl font-black truncate ${
               totalOpenPnl >= 0 ? "text-emerald-400" : "text-rose-400"
             }`}
           >
             {totalOpenPnl >= 0 ? `+$${totalOpenPnl.toFixed(2)}` : `-$${Math.abs(totalOpenPnl).toFixed(2)}`}
           </p>
-          <div className="flex items-center justify-between text-xs pt-1.5 border-t border-slate-700/50 font-sans">
+          <div className="flex items-center justify-between text-[10px] sm:text-xs pt-1 sm:pt-1.5 border-t border-slate-700/50 font-sans">
             <span className="text-slate-400">Positions</span>
-            <span className="font-mono font-bold text-emerald-400">{positions.length} en direct</span>
+            <span className="font-mono font-bold text-emerald-400">{positions.length} direct</span>
           </div>
         </article>
 
-        <article className="admin-card-cyan p-3.5 sm:p-4 space-y-1.5 rounded-2xl shadow-sm">
+        <article className="admin-card-cyan p-2.5 sm:p-4 space-y-1 sm:space-y-1.5 rounded-xl sm:rounded-2xl shadow-sm">
           <div className="flex items-center justify-between">
-            <span className="text-xs font-bold uppercase tracking-wider text-slate-300">AUTO-TRADERS</span>
-            <div className="grid size-8 place-items-center rounded-xl bg-cyan-500/15 text-cyan-400 border border-cyan-500/30">
-              <Bot className="size-4" />
+            <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-slate-300 truncate">AUTO-TRADERS</span>
+            <div className="grid size-6 sm:size-8 place-items-center rounded-lg sm:rounded-xl bg-cyan-500/15 text-cyan-400 border border-cyan-500/30 shrink-0">
+              <Bot className="size-3.5 sm:size-4" />
             </div>
           </div>
-          <p className="text-xl sm:text-2xl font-black text-cyan-300">3 / 3</p>
-          <div className="flex items-center justify-between text-xs pt-1.5 border-t border-cyan-500/20 font-sans">
-            <span className="text-slate-400">Equinix NY4</span>
+          <p className="text-base sm:text-xl lg:text-2xl font-black text-cyan-300 truncate">3 / 3</p>
+          <div className="flex items-center justify-between text-[10px] sm:text-xs pt-1 sm:pt-1.5 border-t border-cyan-500/20 font-sans">
+            <span className="text-slate-400">NY4</span>
             <span className="font-mono font-bold text-emerald-400">100% OK</span>
           </div>
         </article>
 
-        <article className="admin-card-emerald p-3.5 sm:p-4 space-y-1.5 rounded-2xl shadow-sm">
+        <article className="admin-card-emerald p-2.5 sm:p-4 space-y-1 sm:space-y-1.5 rounded-xl sm:rounded-2xl shadow-sm">
           <div className="flex items-center justify-between">
-            <span className="text-xs font-bold uppercase tracking-wider text-slate-300">TOTAL GAINS GÉNÉRÉS</span>
-            <div className="grid size-8 place-items-center rounded-xl bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
-              <TrendingUp className="size-4" />
+            <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-slate-300 truncate">TOTAL GAINS</span>
+            <div className="grid size-6 sm:size-8 place-items-center rounded-lg sm:rounded-xl bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 shrink-0">
+              <TrendingUp className="size-3.5 sm:size-4" />
             </div>
           </div>
-          <p className="text-xl sm:text-2xl font-black text-emerald-400">
+          <p className="text-base sm:text-xl lg:text-2xl font-black text-emerald-400 truncate">
             {totalGains > 0 ? `+$${totalGains.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}` : "$0.00"}
           </p>
-          <div className="flex items-center justify-between text-xs pt-1.5 border-t border-emerald-500/20 font-sans">
-            <span className="text-slate-400">Gains algorithmiques</span>
+          <div className="flex items-center justify-between text-[10px] sm:text-xs pt-1 sm:pt-1.5 border-t border-emerald-500/20 font-sans">
+            <span className="text-slate-400">Gains bots</span>
             <span className="font-mono font-bold text-emerald-400">Net</span>
           </div>
         </article>
@@ -10566,12 +10566,24 @@ export function NexiumDashboard({
               ) : null}
             </button>
 
+            {/* Status Indicator */}
             <span className="hidden sm:inline-flex">
               <StatusPill variant={running ? "emerald" : "rose"}>
                 {running ? "TRADING ACTIF" : "TRADING EN PAUSE"}
               </StatusPill>
             </span>
 
+            {/* Mobile Compact Balance Button */}
+            <button
+              onClick={openDepositModal}
+              className="flex sm:hidden items-center gap-1.5 rounded-xl border border-emerald-500/30 bg-[#141a23] px-2.5 py-1.5 text-xs font-mono font-bold text-[#00D084] hover:bg-[#1a2330] transition cursor-pointer"
+              title={`Solde : $${(balance + bonus).toFixed(2)} USD (Cliquer pour déposer)`}
+            >
+              <Wallet className="size-3.5 text-emerald-400" />
+              <span>${Math.round(balance + bonus).toLocaleString("fr-FR")}</span>
+            </button>
+
+            {/* Desktop Balance Button */}
             <button
               onClick={openDepositModal}
               className="hidden sm:flex items-center gap-2 rounded-xl border border-white/[0.08] bg-[#141a23] px-3.5 py-2 text-sm font-mono font-black text-[#00D084] hover:bg-[#1a2330] transition cursor-pointer"
@@ -10682,20 +10694,20 @@ export function NexiumDashboard({
               )}
             </div>
 
-            {/* Direct Logout Button */}
+            {/* Direct Logout Button (Desktop only, mobile has it in Profile dropdown & sidebar) */}
             <button
               onClick={handleLogout}
               title="Se déconnecter"
-              className="flex items-center gap-1.5 rounded-xl border border-rose-500/30 bg-rose-500/10 px-3 py-2 text-xs font-bold text-rose-400 hover:bg-rose-500/20 hover:border-rose-500/50 transition cursor-pointer"
+              className="hidden sm:flex items-center gap-1.5 rounded-xl border border-rose-500/30 bg-rose-500/10 px-3 py-2 text-xs font-bold text-rose-400 hover:bg-rose-500/20 hover:border-rose-500/50 transition cursor-pointer"
             >
               <LogOut className="size-4" />
-              <span className="hidden sm:inline">Déconnexion</span>
+              <span>Déconnexion</span>
             </button>
           </div>
         </header>
 
         {/* Tab Body */}
-        <main className={`flex-1 p-3 sm:p-4 max-w-[1650px] w-full mx-auto ${activeNav === "Vue d’ensemble" ? "flex flex-col min-h-0" : ""}`}>
+        <main className={`flex-1 p-3 sm:p-4 max-w-[1650px] w-full mx-auto pb-24 lg:pb-6 ${activeNav === "Vue d’ensemble" ? "flex flex-col min-h-0" : ""}`}>
           {activeNav === "Vue d’ensemble" && (
             <OverviewTab
               clientName={clientName}
@@ -11936,6 +11948,48 @@ export function NexiumDashboard({
           </div>
         </div>
       )}
+
+      {/* ── MOBILE BOTTOM NAVIGATION BAR (FIXED FOR TOUCH SCREENS) ── */}
+      <nav className="fixed bottom-0 inset-x-0 z-40 lg:hidden border-t border-white/[0.1] bg-[#0c1017]/95 backdrop-blur-xl px-2 py-1.5 flex items-center justify-around shadow-[0_-8px_20px_rgba(0,0,0,0.6)]">
+        {[
+          { icon: LayoutDashboard, label: "Vue d’ensemble", shortLabel: "Aperçu" },
+          { icon: Monitor, label: "MT5", shortLabel: "MT5" },
+          { icon: SlidersHorizontal, label: "Configuration des Mises", shortLabel: "Mises" },
+          { icon: Wallet, label: "Portefeuille", shortLabel: "Finance" },
+          { icon: Menu, label: "__MENU__", shortLabel: "Menu" },
+        ].map((item) => {
+          const Icon = item.icon;
+          const isMenu = item.label === "__MENU__";
+          const isActive = !isMenu && activeNav === item.label;
+
+          return (
+            <button
+              key={item.shortLabel}
+              type="button"
+              onClick={() => {
+                if (isMenu) {
+                  setMobileOpen(true);
+                } else {
+                  setActiveNav(item.label);
+                  window.scrollTo({ top: 0, behavior: "smooth" });
+                }
+              }}
+              className={`flex flex-col items-center justify-center py-1 px-2.5 rounded-xl transition-all cursor-pointer min-w-[56px] ${
+                isActive
+                  ? "text-[#00D084] font-black"
+                  : "text-gray-400 hover:text-white"
+              }`}
+            >
+              <div className={`p-1 rounded-lg transition-colors ${isActive ? "bg-[#00D084]/15" : ""}`}>
+                <Icon className={`size-5 ${isActive ? "text-[#00D084]" : "text-gray-400"}`} />
+              </div>
+              <span className={`text-[10px] tracking-tight mt-0.5 ${isActive ? "font-bold text-[#00D084]" : "font-medium"}`}>
+                {item.shortLabel}
+              </span>
+            </button>
+          );
+        })}
+      </nav>
     </div>
   );
 }

@@ -169,7 +169,7 @@ function TradingHero({
     <section
       onMouseEnter={onMouseEnter}
       onMouseLeave={onMouseLeave}
-      className="hero-section relative min-h-[820px] md:min-h-[880px] lg:min-h-[920px] flex flex-col justify-between overflow-hidden bg-[#0b0d10] text-white"
+      className="hero-section relative flex flex-col justify-between overflow-hidden bg-[#0b0d10] text-white md:min-h-[880px] lg:min-h-[920px]"
     >
       {/* Background SVG Grid & Ambient Glows */}
       <div
@@ -205,74 +205,73 @@ function TradingHero({
         </svg>
       </div>
 
-      {/* Mobile Hero Content Container - Only visible on mobile */}
-      <div className="relative z-20 flex flex-col items-center justify-center text-center px-4 pt-24 pb-6 max-w-sm mx-auto select-none w-full md:hidden">
+      {/* Mobile Hero Content Container - Clean High-End Luxury Fintech */}
+      <div className="relative z-20 flex flex-col items-center justify-center text-center px-4 pt-36 sm:pt-40 pb-8 max-w-sm mx-auto select-none w-full md:hidden">
         <div key={activeSlide} className="animate-hero-fade flex flex-col items-center w-full">
-          {/* Animated badge with glow effect */}
-          <div className="relative mb-4">
-            <div className="absolute inset-0 bg-[#00D084]/20 blur-xl rounded-full animate-pulse" />
-            <div className="relative inline-flex items-center gap-2 rounded-full border-2 border-[#00D084] bg-[#00D084]/15 px-4 py-2 text-xs font-black tracking-[0.2em] text-[#00D084] uppercase shadow-[0_0_25px_rgba(0,208,132,0.4)]">
-              <span className="size-2 rounded-full bg-[#00D084] animate-ping" />
-              <span className="relative z-10">{currentSlide.badge}</span>
-            </div>
+          {/* 1. Refined Minimalist Pill Badge */}
+          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-[#00D084]/[0.07] backdrop-blur-md px-3.5 py-1.5 mb-4 shadow-[0_0_20px_rgba(0,208,132,0.18)]">
+            <span className="size-2 rounded-full bg-[#00D084] shadow-[0_0_8px_#00D084] animate-pulse" />
+            <span className="text-[11px] font-mono font-bold tracking-[0.16em] text-[#00D084] uppercase">
+              {currentSlide.badge}
+            </span>
           </div>
 
-          {/* Call to Actions with modern card design - MOVED UP */}
-          <div className="flex flex-col items-center justify-center gap-3 w-full mb-4">
+          {/* 2. Crisp Hero Title */}
+          <h1 className="text-[30px] sm:text-[34px] font-black uppercase tracking-tight leading-[1.12] mb-3.5">
+            <span className="block text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">
+              {currentSlide.titlePrefix}
+            </span>
+            <span className="block bg-gradient-to-r from-[#00D084] via-[#2ee29a] to-[#00D084] bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(0,208,132,0.4)]">
+              {currentSlide.titleHighlight}
+            </span>
+          </h1>
+
+          {/* 3. Airy, Clean Description (Unboxed) */}
+          <p className="text-[13px] sm:text-sm text-slate-300/90 font-normal leading-relaxed max-w-[330px] mx-auto mb-6">
+            {currentSlide.description}
+          </p>
+
+          {/* 4. Cohesive Premium Dual-CTA Buttons */}
+          <div className="flex flex-col items-center justify-center gap-2.5 w-full max-w-[340px] mb-6">
             <Button
               asChild
-              className="relative w-full rounded-2xl bg-gradient-to-r from-[#00D084] to-[#00ff66] px-6 py-4 text-sm font-black text-black tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_40px_rgba(0,208,132,0.6)] group overflow-hidden"
+              className="h-12 w-full rounded-xl bg-gradient-to-r from-[#00D084] via-[#05e090] to-[#00D084] text-[#041a12] font-black text-xs uppercase tracking-wider shadow-[0_4px_25px_rgba(0,208,132,0.35)] hover:shadow-[0_6px_30px_rgba(0,208,132,0.5)] active:scale-[0.98] transition-all duration-200 border-none group"
             >
-              <Link to={currentSlide.primaryCta.to} className="flex items-center justify-center gap-2 relative z-10">
-                <span className="relative z-10">{currentSlide.primaryCta.label}</span>
-                <ArrowRight className="size-4 relative z-10 group-hover:translate-x-1 transition-transform" />
-                <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
+              <Link to={currentSlide.primaryCta.to} className="flex items-center justify-center gap-2">
+                <span>{currentSlide.primaryCta.label}</span>
+                <ArrowRight className="size-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </Button>
             <Button
               asChild
               variant="outline"
-              className="relative w-full rounded-2xl border-2 border-white/20 bg-black/60 backdrop-blur-xl px-6 py-4 text-sm font-bold text-white transition-all duration-300 hover:border-[#00D084]/50 hover:bg-[#00D084]/10 hover:shadow-[0_0_30px_rgba(0,208,132,0.3)] overflow-hidden"
+              className="h-12 w-full rounded-xl border border-white/15 bg-white/[0.04] hover:bg-white/[0.08] hover:border-[#00D084]/40 text-white font-bold text-xs uppercase tracking-wider active:scale-[0.98] transition-all duration-200 backdrop-blur-md"
             >
-              <Link to={currentSlide.secondaryCta.to} className="relative z-10">
-                {currentSlide.secondaryCta.label}
+              <Link to={currentSlide.secondaryCta.to} className="flex items-center justify-center">
+                <span>{currentSlide.secondaryCta.label}</span>
               </Link>
             </Button>
           </div>
 
-          {/* Mobile Carousel Indicators with enhanced design - MOVED UP */}
-          <div className="flex items-center justify-center gap-4 mb-6">
+          {/* 5. Minimalist Slide Indicators */}
+          <div className="flex items-center justify-center gap-2">
             {slides.map((_, idx) => (
               <button
                 key={idx}
                 type="button"
                 onClick={() => onSelect(idx)}
                 aria-label={`Slide ${idx + 1}`}
-                className={`relative transition-all duration-300 cursor-pointer ${
-                  idx === activeSlide
-                    ? "w-10 h-2 bg-[#00D084] rounded-full shadow-[0_0_15px_rgba(0,208,132,0.6)] scale-110"
-                    : "w-2 h-2 bg-white/30 rounded-full hover:bg-white/50 hover:scale-125"
-                }`}
-              />
+                className="p-1 cursor-pointer transition-all duration-300"
+              >
+                <span
+                  className={`block transition-all duration-300 rounded-full ${
+                    idx === activeSlide
+                      ? "w-7 h-1.5 bg-[#00D084] shadow-[0_0_10px_rgba(0,208,132,0.8)]"
+                      : "w-1.5 h-1.5 bg-white/20 hover:bg-white/40"
+                  }`}
+                />
+              </button>
             ))}
-          </div>
-
-          {/* Main heading with gradient text effect */}
-          <h1 className="relative mb-4 text-3xl font-black uppercase tracking-tight leading-[1.1]">
-            <div className="absolute inset-0 bg-gradient-to-r from-[#00D084]/20 to-transparent blur-2xl" />
-            <span className="relative block text-white mb-1">
-              {currentSlide.titlePrefix}
-            </span>
-            <span className="relative block bg-gradient-to-r from-[#00D084] via-[#00ff66] to-[#00D084] bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(0,208,132,0.5)]">
-              {currentSlide.titleHighlight}
-            </span>
-          </h1>
-
-          {/* Value proposition with glass effect */}
-          <div className="relative p-4 rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 shadow-2xl">
-            <p className="text-sm text-gray-200 font-medium leading-relaxed">
-              {currentSlide.description}
-            </p>
           </div>
         </div>
       </div>
@@ -350,24 +349,24 @@ function TradingHero({
       </div>
 
       {/* BOTTOM 4 STATIC FEATURE ITEMS */}
-      <div className="relative z-20 w-full border-t border-white/10 bg-[#0b0d10]/85 backdrop-blur-md">
-        <div className="mx-auto max-w-[1440px] px-4 sm:px-8">
-          <div className="grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-white/10">
+      <div className="relative z-20 w-full border-t border-white/10 bg-[#0b0d10]/90 backdrop-blur-md">
+        <div className="mx-auto max-w-[1440px] px-2 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-white/10">
             {staticHeroFeatures.map((feat, i) => {
               const IconComponent = feat.icon;
               return (
                 <div
                   key={i}
-                  className="group flex items-center justify-center gap-3.5 py-4 sm:py-5 px-3 sm:px-6 transition-all duration-300 hover:bg-[#00D084]/5 cursor-default"
+                  className="bg-[#0b0d10] group flex items-center justify-start xs:justify-center sm:justify-center gap-3 sm:gap-4 py-4 sm:py-5 lg:py-6 px-3.5 sm:px-5 lg:px-6 transition-all duration-300 hover:bg-[#00D084]/5 cursor-default"
                 >
-                  <div className="size-9 sm:size-10 rounded-xl bg-[#00D084]/10 border border-[#00D084]/25 text-[#00D084] flex items-center justify-center shrink-0 group-hover:bg-[#00D084] group-hover:text-black group-hover:border-[#00D084] group-hover:shadow-[0_0_18px_rgba(0,208,132,0.35)] transition-all duration-300">
-                    <IconComponent className="size-4 sm:size-5" />
+                  <div className="size-11 sm:size-12 lg:size-14 rounded-xl sm:rounded-2xl bg-[#00D084]/10 border border-[#00D084]/30 text-[#00D084] flex items-center justify-center shrink-0 group-hover:bg-[#00D084] group-hover:text-black group-hover:border-[#00D084] group-hover:shadow-[0_0_22px_rgba(0,208,132,0.4)] transition-all duration-300">
+                    <IconComponent className="size-5 sm:size-6 lg:size-7" />
                   </div>
                   <div className="min-w-0">
-                    <div className="text-sm sm:text-base font-black text-white group-hover:text-[#00D084] transition-colors truncate">
+                    <div className="text-[13px] sm:text-base lg:text-lg font-black text-white group-hover:text-[#00D084] transition-colors truncate leading-tight">
                       {feat.title}
                     </div>
-                    <div className="text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.14em] text-gray-400 group-hover:text-gray-200 transition-colors truncate mt-0.5">
+                    <div className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gray-400 group-hover:text-gray-200 transition-colors truncate mt-1">
                       {feat.subtitle}
                     </div>
                   </div>
@@ -413,7 +412,7 @@ function HomePage() {
 
         {/* 2. SECTION: COMMODITIES SIMULATOR SHOWCASE (CLEAN PURE WHITE THEME) */}
         <ScrollReveal className="bg-white">
-          <section className="relative w-full bg-white py-24 sm:py-28 text-gray-900 border-b border-gray-200">
+          <section className="relative w-full bg-white py-12 sm:py-20 md:py-28 text-gray-900 border-b border-gray-200">
             <Suspense
               fallback={
                 <div className="mx-auto min-h-[560px] max-w-7xl animate-pulse rounded-3xl bg-gray-100" />
@@ -454,7 +453,7 @@ function HomePage() {
 
         {/* 3. SECTION: STOCKS & INDICES SIMULATOR SHOWCASE (ELEGANT OBSIDIAN CHARCOAL #0b0d10) */}
         <ScrollReveal className="bg-[#0b0d10]">
-          <section className="relative w-full bg-[#0b0d10] py-24 sm:py-28 border-b border-gray-800/80">
+          <section className="relative w-full bg-[#0b0d10] py-12 sm:py-20 md:py-28 border-b border-gray-800/80">
             <Suspense
               fallback={
                 <div className="mx-auto min-h-[560px] max-w-7xl animate-pulse rounded-3xl bg-white/5" />
@@ -490,7 +489,7 @@ function HomePage() {
 
         {/* 5. SECTION 4: RAW SPREAD PRICING & LIQUIDITY (PURE WHITE THEME) */}
         <ScrollReveal className="bg-white">
-          <section className="w-full bg-white py-24 sm:py-28 text-gray-900 border-b border-gray-200">
+          <section className="w-full bg-white py-12 sm:py-20 md:py-28 text-gray-900 border-b border-gray-200">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 md:px-8 flex flex-col gap-12">
               {/* Top Large Feature Hero Card */}
               <div className="premium-light-card p-8 sm:p-12 md:p-16">
@@ -681,7 +680,7 @@ function HomePage() {
 
         {/* 6. SECTION 5: EQUINIX DATA CENTERS & ULTRA-LOW LATENCY (OBSIDIAN CHARCOAL #0b0d10) */}
         <ScrollReveal className="bg-[#0b0d10]">
-          <section className="relative w-full bg-[#0b0d10] py-24 sm:py-28 text-white border-t border-gray-800/80">
+          <section className="relative w-full bg-[#0b0d10] py-12 sm:py-20 md:py-28 text-white border-t border-gray-800/80">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 flex flex-col gap-14">
               <div className="text-center max-w-3xl mx-auto">
                 <span className="text-xs font-extrabold text-[#00D084] uppercase tracking-widest bg-[#00D084]/10 px-4 py-1.5 rounded-full border border-[#00D084]/30">
@@ -790,7 +789,7 @@ function HomePage() {
 
         {/* 7. SECTION 6: PROPRIETARY ALGO TECH ECOSYSTEM (CLEAN LIGHT THEME) */}
         <ScrollReveal className="bg-[#f4f6f9]">
-          <section className="w-full bg-[#f4f6f9] py-24 sm:py-28 text-gray-900 border-t border-gray-200">
+          <section className="w-full bg-[#f4f6f9] py-12 sm:py-20 md:py-28 text-gray-900 border-t border-gray-200">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 flex flex-col gap-14">
               <div className="text-center max-w-3xl mx-auto">
                 <span className="text-xs font-extrabold text-[#059669] uppercase tracking-widest bg-[#00D084]/15 px-4 py-1.5 rounded-full border border-[#00D084]/30">
@@ -903,7 +902,7 @@ function HomePage() {
 
         {/* 8. SECTION 7: 4-STEP AUTOMATION PROTOCOL (OBSIDIAN CHARCOAL #0b0d10) */}
         <ScrollReveal className="bg-[#0b0d10]">
-          <section className="relative w-full bg-[#0b0d10] py-24 sm:py-28 text-white border-t border-gray-800/80">
+          <section className="relative w-full bg-[#0b0d10] py-12 sm:py-20 md:py-28 text-white border-t border-gray-800/80">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 flex flex-col gap-14">
               <div className="text-center max-w-3xl mx-auto">
                 <span className="text-xs font-extrabold text-[#00D084] uppercase tracking-widest bg-[#00D084]/10 px-4 py-1.5 rounded-full border border-[#00D084]/30">

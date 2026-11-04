@@ -648,20 +648,19 @@
 .hero-section {
   position: relative;
   isolation: isolate;
-  min-height: 850px;
   overflow: hidden;
   background: #05080e;
 }
 
 @media (min-width: 768px) {
   .hero-section {
-    min-height: 940px;
+    min-height: 880px;
   }
 }
 
 @media (min-width: 1024px) {
   .hero-section {
-    min-height: 990px;
+    min-height: 940px;
   }
 }
 

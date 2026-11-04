@@ -1490,7 +1490,7 @@ export function MetaTrader5Terminal({
   return (
     <div className="flex flex-col bg-[#131722] border border-[#2a2e39] rounded-2xl shadow-2xl overflow-hidden font-sans select-none text-[#d1d4dc] antialiased">
       {/* ── 1. TOP TRADINGVIEW TOOLBAR HEADER (DARK THEME) ── */}
-      <div className="flex items-center justify-between border-b border-[#2a2e39] bg-[#131722] px-2.5 py-1 text-xs font-semibold overflow-x-auto no-scrollbar gap-1.5 h-10">
+      <div className="flex items-center justify-between border-b border-[#2a2e39] bg-[#131722] px-2.5 py-1 text-xs font-semibold overflow-x-auto no-scrollbar touch-pan-x gap-1.5 h-10">
         {/* Left Side Controls */}
         <div className="flex items-center gap-1 shrink-0">
           {/* Main Menu Hamburger */}
@@ -1664,9 +1664,9 @@ export function MetaTrader5Terminal({
       </div>
 
       {/* ── 2. MAIN WORKSPACE ROW (LEFT TOOLBAR + CHART + COMPACT RIGHT SIDEBAR + FAR RIGHT STRIP) ── */}
-      <div className="flex flex-row flex-1 min-h-[580px] relative bg-[#131722]">
+      <div className="flex flex-row flex-1 min-h-[380px] sm:min-h-[480px] md:min-h-[580px] relative bg-[#131722]">
         {/* LEFT DRAWING TOOLBAR STRIP (DARK) */}
-        <div className="w-11 border-r border-[#2a2e39] bg-[#131722] flex flex-col items-center py-2 gap-1 text-[#787b86] shrink-0 z-10">
+        <div className="w-9 sm:w-11 border-r border-[#2a2e39] bg-[#131722] flex flex-col items-center py-2 gap-1 text-[#787b86] shrink-0 z-10">
           {/* Top Hamburger Menu */}
           <button
             onClick={() => setShowToolsDrawer(!showToolsDrawer)}

@@ -63,20 +63,20 @@ export function SiteHeader({ transparent = false }: { transparent?: boolean }) {
             : "max-h-14 overflow-visible border-b opacity-100"
         }`}
       >
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 sm:px-6">
-          <div className="flex items-center gap-4 font-semibold tracking-wide">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-3 sm:px-6">
+          <div className="flex items-center gap-2.5 sm:gap-4 font-semibold tracking-wide overflow-x-auto no-scrollbar py-0.5">
             <Link
               to="/how-it-works"
-              className="cursor-pointer text-xs font-extrabold tracking-wider text-[#00D084] uppercase hover:underline"
+              className="cursor-pointer text-[11px] sm:text-xs font-extrabold tracking-wider text-[#00D084] uppercase hover:underline shrink-0"
             >
               {t.nav.automation}
             </Link>
             <span className="text-gray-700">|</span>
-            <Link to="/about" className="text-xs transition-colors hover:text-[#00D084]">
+            <Link to="/about" className="text-[11px] sm:text-xs transition-colors hover:text-[#00D084] shrink-0">
               {t.nav.partners}
             </Link>
             <span className="text-gray-700">|</span>
-            <Link to="/blog" className="text-xs transition-colors hover:text-[#00D084]">
+            <Link to="/blog" className="text-[11px] sm:text-xs transition-colors hover:text-[#00D084] shrink-0">
               {t.nav.blog}
             </Link>
           </div>
@@ -98,17 +98,17 @@ export function SiteHeader({ transparent = false }: { transparent?: boolean }) {
           transparent ? "bg-[#05080e]/35" : ""
         }`}
       >
-        <Link to="/" className="group flex flex-col justify-center py-1 leading-none">
-          <div className="flex items-center gap-2.5">
-            <span className="font-mono text-2xl font-black tracking-[0.22em] text-white uppercase drop-shadow-[0_2px_10px_rgba(255,255,255,0.15)] transition-colors duration-300 group-hover:text-[#00D084] sm:text-3xl">
+        <Link to="/" className="group flex flex-col justify-center py-1 leading-none shrink-0">
+          <div className="flex items-center gap-2 sm:gap-2.5">
+            <span className="font-mono text-xl font-black tracking-[0.2em] text-white uppercase drop-shadow-[0_2px_10px_rgba(255,255,255,0.15)] transition-colors duration-300 group-hover:text-[#00D084] sm:text-2xl md:text-3xl">
               NEXIUM
             </span>
-            <span className="h-4 w-px bg-gradient-to-b from-[#00D084] to-transparent opacity-80 sm:h-5" />
-            <span className="text-xs font-extrabold tracking-[0.3em] text-[#00D084] uppercase drop-shadow-[0_0_8px_rgba(0,208,132,0.3)] sm:text-sm">
+            <span className="h-3.5 sm:h-4 w-px bg-gradient-to-b from-[#00D084] to-transparent opacity-80" />
+            <span className="text-[10px] sm:text-xs md:text-sm font-extrabold tracking-[0.25em] sm:tracking-[0.3em] text-[#00D084] uppercase drop-shadow-[0_0_8px_rgba(0,208,132,0.3)]">
               MARKETS
             </span>
           </div>
-          <span className="mt-1 font-sans text-[9px] font-extrabold tracking-[0.35em] text-gray-400 uppercase transition-colors group-hover:text-white sm:text-[10px]">
+          <span className="mt-1 font-sans text-[8px] sm:text-[9px] md:text-[10px] font-extrabold tracking-[0.3em] text-gray-400 uppercase transition-colors group-hover:text-white">
             {t.nav.brandSub}
           </span>
         </Link>
@@ -160,16 +160,13 @@ export function SiteHeader({ transparent = false }: { transparent?: boolean }) {
           </Link>
         </div>
 
-        <div className="flex items-center gap-2 lg:hidden">
-          {/* Mobile direct quick switcher */}
-          <LanguageSelector variant="compact" showIcon={false} className="bg-slate-900/90 border-slate-800 text-[11px] px-2.5 py-1" />
-
-          {/* Quick Register Icon Mobile */}
+        <div className="flex items-center gap-1.5 sm:gap-2 lg:hidden">
+          {/* Quick Register Icon Mobile (hidden on very small mobile to prevent crowding) */}
           <Link
             to="/register"
             aria-label={t.nav.openAccount}
             title={t.nav.openAccount}
-            className="flex size-9 items-center justify-center rounded-full bg-[#00D084] text-black shadow-sm"
+            className="hidden sm:flex size-9 items-center justify-center rounded-full bg-[#00D084] text-black shadow-sm"
           >
             <UserPlus className="size-4" />
           </Link>
@@ -179,7 +176,7 @@ export function SiteHeader({ transparent = false }: { transparent?: boolean }) {
             to="/login"
             aria-label={t.nav.login}
             title={t.nav.login}
-            className="flex size-9 items-center justify-center rounded-full border border-gray-700 bg-slate-900 text-gray-200"
+            className="flex size-9 items-center justify-center rounded-full border border-[#00D084]/30 bg-slate-900/90 text-gray-200 hover:text-[#00D084]"
           >
             <LogIn className="size-4" />
           </Link>
@@ -190,9 +187,9 @@ export function SiteHeader({ transparent = false }: { transparent?: boolean }) {
                 variant="outline"
                 size="icon"
                 aria-label="Open menu"
-                className="size-10 border-gray-600 bg-transparent text-white hover:border-[#00D084] hover:text-[#00D084]"
+                className="size-9 sm:size-10 border-gray-700 bg-slate-900/80 text-white hover:border-[#00D084] hover:text-[#00D084]"
               >
-                <Menu className="size-6" />
+                <Menu className="size-5 sm:size-6" />
               </Button>
             </SheetTrigger>
             <SheetContent
