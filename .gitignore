@@ -38,3 +38,7 @@ dist-ssr
 *.sln
 *.sw?
 supabase/.temp/
+
+# Exports locaux (données clients — ne jamais committer)
+exports/
+*.xlsx

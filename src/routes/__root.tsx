@@ -12,10 +12,12 @@ import { Toaster } from "../components/ui/sonner";
 
 import appCss from "../styles.css?url";
 import { CookieBanner } from "../components/site/CookieBanner";
+import { MaintenancePage } from "../components/site/MaintenancePage";
 import { PageViewTracker } from "../components/site/PageViewTracker";
 import { ScrollToTop } from "../components/site/ScrollToTop";
 import { LanguageProvider } from "../context/LanguageContext";
 import { NotFoundPage } from "../components/site/NotFoundPage";
+import { MAINTENANCE_MODE } from "../lib/maintenance";
 
 function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   console.error(error);
@@ -112,6 +114,16 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+
+  if (MAINTENANCE_MODE) {
+    return (
+      <QueryClientProvider client={queryClient}>
+        <LanguageProvider>
+          <MaintenancePage />
+        </LanguageProvider>
+      </QueryClientProvider>
+    );
+  }
 
   return (
     <QueryClientProvider client={queryClient}>

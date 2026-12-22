@@ -27,7 +27,7 @@ function AboutPage() {
       title: t.about.val1Title,
       text: t.about.val1Desc,
       icon: Activity,
-      color: "text-[#00c853] bg-emerald-50 border-emerald-100",
+      color: "text-[#059669] bg-emerald-50 border-emerald-100",
     },
     {
       title: t.about.val2Title,
@@ -77,15 +77,15 @@ function AboutPage() {
             return (
               <div
                 key={v.title}
-                className="bg-[#05170b]/90 rounded-3xl p-8 border border-[#00ff66]/20 hover:border-[#00ff66]/50 transition-all duration-300 shadow-xl hover:-translate-y-1.5 group flex flex-col justify-between relative overflow-hidden"
+                className="bg-[#05170b]/90 rounded-3xl p-8 border border-[#10B981]/20 hover:border-[#10B981]/50 transition-all duration-300 shadow-xl hover:-translate-y-1.5 group flex flex-col justify-between relative overflow-hidden"
               >
-                <div className="absolute top-0 right-0 size-32 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-[#00ff66]/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+                <div className="absolute top-0 right-0 size-32 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-[#10B981]/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
 
                 <div>
-                  <div className="size-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-[#00ff66] mb-6 group-hover:scale-110 transition-transform">
+                  <div className="size-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-[#10B981] mb-6 group-hover:scale-110 transition-transform">
                     <Icon className="size-6" />
                   </div>
-                  <h2 className="text-xl font-black text-white tracking-tight group-hover:text-[#00ff66] transition-colors">
+                  <h2 className="text-xl font-black text-white tracking-tight group-hover:text-[#10B981] transition-colors">
                     {v.title}
                   </h2>
                   <p className="mt-3 text-sm sm:text-base leading-relaxed text-gray-300 font-medium">
@@ -95,7 +95,7 @@ function AboutPage() {
 
                 <div className="mt-8 pt-4 border-t border-white/10 flex items-center justify-between text-xs font-mono text-gray-400">
                   <span>{language === "fr" ? "GARANTIE NEXIUM" : "NEXIUM STANDARD"}</span>
-                  <span className="size-2 rounded-full bg-[#00ff66] shadow-[0_0_8px_#00ff66]" />
+                  <span className="size-2 rounded-full bg-[#10B981] shadow-[0_0_8px_#10B981]" />
                 </div>
               </div>
             );
@@ -109,7 +109,7 @@ function AboutPage() {
           {/* Pillars Grid */}
           <div>
             <div className="max-w-2xl mb-10">
-              <span className="text-xs font-extrabold text-[#00c853] uppercase tracking-widest flex items-center gap-2">
+              <span className="text-xs font-extrabold text-[#059669] uppercase tracking-widest flex items-center gap-2">
                 <Server className="size-4" />
                 <span>{language === "fr" ? "PILIERS DE L'INFRASTRUCTURE" : "INFRASTRUCTURE PILLARS"}</span>
               </span>
@@ -138,7 +138,7 @@ function AboutPage() {
 
                   <div className="mt-8 pt-4 border-t border-gray-100 flex items-center justify-between text-xs font-bold text-gray-400">
                     <span>{language === "fr" ? "ACCÉLÉRATION NY4" : "NY4 ACCELERATED"}</span>
-                    <Zap className="size-4 text-[#00c853]" />
+                    <Zap className="size-4 text-[#059669]" />
                   </div>
                 </div>
               ))}
@@ -146,9 +146,9 @@ function AboutPage() {
           </div>
 
           {/* CTA Banner */}
-          <div className="rounded-[32px] bg-gradient-to-r from-[#012812] via-[#011d0d] to-[#001409] p-8 sm:p-12 text-white flex flex-col lg:flex-row items-center justify-between gap-8 shadow-2xl border border-[#00ff66]/25 relative overflow-hidden">
+          <div className="rounded-[32px] bg-gradient-to-r from-[#012812] via-[#011d0d] to-[#001409] p-8 sm:p-12 text-white flex flex-col lg:flex-row items-center justify-between gap-8 shadow-2xl border border-[#10B981]/25 relative overflow-hidden">
             <div className="relative z-10 space-y-3 text-center lg:text-left max-w-2xl">
-              <div className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest text-[#00ff66]">
+              <div className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest text-[#10B981]">
                 <ShieldCheck className="size-4.5" />
                 <span>{language === "fr" ? "EXPÉRIENCE INSTITUTIONNELLE" : "INSTITUTIONAL GRADE"}</span>
               </div>
@@ -164,7 +164,7 @@ function AboutPage() {
 
             <Button
               asChild
-              className="relative z-10 bg-[#00ff66] text-black hover:bg-[#00e65c] rounded-2xl px-8 py-4 text-sm font-black uppercase tracking-wider transition-all duration-300 shadow-[0_0_25px_rgba(0,255,102,0.45)] hover:scale-105 shrink-0"
+              className="relative z-10 bg-[#10B981] text-black hover:bg-[#34D399] rounded-2xl px-8 py-4 text-sm font-black uppercase tracking-wider transition-all duration-300 shadow-[0_0_25px_rgba(16,185,129,0.45)] hover:scale-105 shrink-0"
             >
               <Link to="/robots" className="flex items-center gap-2">
                 <span>{language === "fr" ? "Explorer les Robots" : "Explore Robots"}</span>

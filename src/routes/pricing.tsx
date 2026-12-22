@@ -172,13 +172,13 @@ function PricingPage() {
               key={p.name}
               className={`rounded-3xl flex flex-col p-8 transition-all duration-300 relative ${
                 p.highlight
-                  ? "bg-[#061911]/95 border-2 border-[#00D084] shadow-[0_10px_35px_rgba(0,208,132,0.22)] scale-105 z-10 hover:-translate-y-1"
-                  : "bg-[#081510]/90 border border-[#00D084]/20 hover:border-[#00D084]/50 shadow-xl hover:-translate-y-1"
+                  ? "bg-[#061911]/95 border-2 border-[#10B981] shadow-[0_10px_35px_rgba(16,185,129,0.22)] scale-105 z-10 hover:-translate-y-1"
+                  : "bg-[#081510]/90 border border-[#10B981]/20 hover:border-[#10B981]/50 shadow-xl hover:-translate-y-1"
               }`}
             >
               {p.highlight ? (
-                <span className="mb-4 inline-flex w-fit items-center gap-1.5 rounded-full border border-[#00D084]/40 bg-[#00D084]/15 px-3.5 py-1 text-xs font-extrabold uppercase tracking-widest text-[#00D084] shadow-[0_0_12px_rgba(0,208,132,0.2)]">
-                  <span className="size-2 rounded-full bg-[#00D084] animate-pulse" />
+                <span className="mb-4 inline-flex w-fit items-center gap-1.5 rounded-full border border-[#10B981]/40 bg-[#10B981]/15 px-3.5 py-1 text-xs font-extrabold uppercase tracking-widest text-[#10B981] shadow-[0_0_12px_rgba(16,185,129,0.2)]">
+                  <span className="size-2 rounded-full bg-[#10B981] animate-pulse" />
                   {language === "fr" ? "LE PLUS POPULAIRE" : "MOST POPULAR"}
                 </span>
               ) : null}
@@ -193,7 +193,7 @@ function PricingPage() {
               <ul className="mt-8 flex-1 space-y-3.5">
                 {p.features.map((f) => (
                   <li key={f} className="flex items-center gap-3 text-sm">
-                    <div className="flex size-5 items-center justify-center rounded-full bg-[#00D084]/20 text-[#00D084] shrink-0">
+                    <div className="flex size-5 items-center justify-center rounded-full bg-[#10B981]/20 text-[#10B981] shrink-0">
                       <Check className="size-3.5 stroke-[3]" />
                     </div>
                     <span className="text-gray-200 font-medium">{f}</span>
@@ -204,8 +204,8 @@ function PricingPage() {
                 asChild
                 className={`mt-8 rounded-2xl py-4 text-sm font-black uppercase tracking-wider transition-all hover:scale-105 cursor-pointer ${
                   p.highlight
-                    ? "neon-btn text-[#021a11]"
-                    : "border border-gray-700 bg-gray-900 text-white hover:bg-gray-800 hover:border-gray-600 hover:text-[#00D084]"
+                    ? "neon-btn text-[#031A12]"
+                    : "border border-gray-700 bg-gray-900 text-white hover:bg-gray-800 hover:border-gray-600 hover:text-[#10B981]"
                 }`}
               >
                 <Link to="/register">
@@ -312,9 +312,9 @@ function PricingPage() {
           </div>
 
           {/* CTA Banner */}
-          <div className="rounded-[32px] bg-gradient-to-r from-[#021f14] via-[#02180f] to-[#01110a] p-8 sm:p-12 text-white flex flex-col lg:flex-row items-center justify-between gap-8 shadow-2xl border border-[#00D084]/25 relative overflow-hidden">
+          <div className="rounded-[32px] bg-gradient-to-r from-[#021f14] via-[#02180f] to-[#01110a] p-8 sm:p-12 text-white flex flex-col lg:flex-row items-center justify-between gap-8 shadow-2xl border border-[#10B981]/25 relative overflow-hidden">
             <div className="relative z-10 space-y-3 text-center lg:text-left max-w-2xl">
-              <div className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest text-[#00D084]">
+              <div className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest text-[#10B981]">
                 <ShieldCheck className="size-4.5" />
                 <span>{language === "fr" ? "PRÊT À DÉPLOYER ?" : "READY TO DEPLOY?"}</span>
               </div>
@@ -330,7 +330,7 @@ function PricingPage() {
 
             <Button
               asChild
-              className="relative z-10 neon-btn rounded-2xl px-8 py-4 text-sm font-black uppercase tracking-wider transition-all duration-300 hover:scale-105 shrink-0 cursor-pointer text-[#021a11]"
+              className="relative z-10 neon-btn rounded-2xl px-8 py-4 text-sm font-black uppercase tracking-wider transition-all duration-300 hover:scale-105 shrink-0 cursor-pointer text-[#031A12]"
             >
               <Link to="/register" className="flex items-center gap-2">
                 <span>{language === "fr" ? "Créer Mon Compte Maintenant" : "Create My Account Now"}</span>

@@ -73,20 +73,20 @@ function RobotsPage() {
       />
 
       {/* 2. Main Dark Showcase Canvas */}
-      <section className="bg-[#030906] py-14 px-4 border-b border-[#00D084]/20 relative overflow-hidden text-white">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 size-[650px] bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-[#00D084]/12 via-transparent to-transparent pointer-events-none" />
+      <section className="bg-[#030906] py-14 px-4 border-b border-[#10B981]/20 relative overflow-hidden text-white">
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 size-[650px] bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-[#10B981]/12 via-transparent to-transparent pointer-events-none" />
 
         <div className="mx-auto max-w-6xl relative z-10 space-y-10">
           {/* Control Bar: Search & Category Chips */}
-          <div className="bg-[#061911]/95 rounded-3xl p-6 border border-[#00D084]/25 shadow-2xl flex flex-col lg:flex-row items-center justify-between gap-4">
+          <div className="bg-[#061911]/95 rounded-3xl p-6 border border-[#10B981]/25 shadow-2xl flex flex-col lg:flex-row items-center justify-between gap-4">
             {/* Search Input */}
             <div className="relative w-full lg:w-80">
-              <Search className="absolute left-4 top-3.5 size-4 text-[#00D084]" />
+              <Search className="absolute left-4 top-3.5 size-4 text-[#10B981]" />
               <Input
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder={language === "fr" ? "Rechercher (Or, Scalper, Crypto)..." : "Search (Gold, Scalper, Crypto)..."}
-                className="w-full rounded-2xl border-[#00D084]/25 bg-black/40 px-11 py-2.5 text-xs text-white placeholder:text-gray-500 focus:border-[#00D084] focus:ring-1 focus:ring-[#00D084]"
+                className="w-full rounded-2xl border-[#10B981]/25 bg-black/40 px-11 py-2.5 text-xs text-white placeholder:text-gray-500 focus:border-[#10B981] focus:ring-1 focus:ring-[#10B981]"
               />
             </div>
 
@@ -98,7 +98,7 @@ function RobotsPage() {
                   onClick={() => setCategory(c)}
                   className={`px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider transition-all duration-200 cursor-pointer ${
                     category === c
-                      ? "bg-[#00D084] text-[#021a11] shadow-[0_0_12px_rgba(0,208,132,0.3)] scale-105"
+                      ? "bg-[#10B981] text-[#031A12] shadow-[0_0_12px_rgba(16,185,129,0.3)] scale-105"
                       : "bg-white/5 text-gray-300 hover:bg-white/10 hover:text-white"
                   }`}
                 >
@@ -108,7 +108,7 @@ function RobotsPage() {
             </div>
 
             {/* Counter Badge */}
-            <div className="flex items-center gap-2 text-xs font-mono text-[#00D084]">
+            <div className="flex items-center gap-2 text-xs font-mono text-[#10B981]">
               <Sparkles className="size-3.5 animate-pulse" />
               <span>
                 {filteredRobots.length} / 3 {language === "fr" ? "EA AFFICHÉS" : "EAs SHOWN"}
@@ -121,15 +121,15 @@ function RobotsPage() {
             {filteredRobots.map((r, index) => (
               <div
                 key={r.slug}
-                className="bg-[#061911]/95 rounded-[32px] p-8 border-2 border-[#00D084]/25 hover:border-[#00D084] transition-all duration-300 shadow-2xl hover:shadow-[0_10px_35px_rgba(0,208,132,0.18)] flex flex-col justify-between group relative overflow-hidden hover:-translate-y-2"
+                className="bg-[#061911]/95 rounded-[32px] p-8 border-2 border-[#10B981]/25 hover:border-[#10B981] transition-all duration-300 shadow-2xl hover:shadow-[0_10px_35px_rgba(16,185,129,0.18)] flex flex-col justify-between group relative overflow-hidden hover:-translate-y-2"
               >
                 {/* Background Glow */}
-                <div className="absolute top-0 right-0 size-40 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-[#00D084]/15 via-transparent to-transparent pointer-events-none" />
+                <div className="absolute top-0 right-0 size-40 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-[#10B981]/15 via-transparent to-transparent pointer-events-none" />
 
                 <div>
                   {/* Top Badges */}
                   <div className="flex items-center justify-between gap-2">
-                    <span className="px-3 py-1 rounded-full bg-[#00D084]/10 border border-[#00D084]/35 text-[10px] font-mono font-black text-[#00D084]">
+                    <span className="px-3 py-1 rounded-full bg-[#10B981]/10 border border-[#10B981]/35 text-[10px] font-mono font-black text-[#10B981]">
                       0{index + 1} / EA {r.categories[0]?.toUpperCase()}
                     </span>
                     <span className="px-2.5 py-1 rounded-md bg-white/5 font-mono text-[10px] font-black text-gray-300 border border-white/10">
@@ -138,10 +138,10 @@ function RobotsPage() {
                   </div>
 
                   {/* Robot Title & Strategy */}
-                  <h3 className="mt-6 text-2xl font-black text-white group-hover:text-[#00D084] transition-colors">
+                  <h3 className="mt-6 text-2xl font-black text-white group-hover:text-[#10B981] transition-colors">
                     {r.name}
                   </h3>
-                  <p className="mt-2 text-xs font-bold text-[#00D084] uppercase tracking-wide">
+                  <p className="mt-2 text-xs font-bold text-[#10B981] uppercase tracking-wide">
                     {r.strategy}
                   </p>
 
@@ -166,7 +166,7 @@ function RobotsPage() {
                       <span className="text-[9px] font-bold text-gray-400 uppercase tracking-wider block">
                         {language === "fr" ? "Réussite" : "Win Rate"}
                       </span>
-                      <span className="text-base font-black text-[#00D084]">
+                      <span className="text-base font-black text-[#10B981]">
                         {r.demoStats.winRate}%
                       </span>
                     </div>
@@ -193,7 +193,7 @@ function RobotsPage() {
                 <div className="mt-8 pt-6 border-t border-white/10">
                   <Button
                     asChild
-                    className="w-full neon-btn rounded-2xl py-3.5 text-xs font-black uppercase tracking-wider transition-all hover:scale-[1.02] cursor-pointer text-[#021a11]"
+                    className="w-full neon-btn rounded-2xl py-3.5 text-xs font-black uppercase tracking-wider transition-all hover:scale-[1.02] cursor-pointer text-[#031A12]"
                   >
                     <Link
                       to="/robots/$slug"
@@ -264,9 +264,9 @@ function RobotsPage() {
           </div>
 
           {/* Custom EA Banner */}
-          <div className="rounded-[32px] bg-gradient-to-r from-[#021f14] via-[#02180f] to-[#01110a] p-8 sm:p-10 text-white flex flex-col lg:flex-row items-center justify-between gap-6 shadow-2xl border border-[#00D084]/25 relative overflow-hidden">
+          <div className="rounded-[32px] bg-gradient-to-r from-[#021f14] via-[#02180f] to-[#01110a] p-8 sm:p-10 text-white flex flex-col lg:flex-row items-center justify-between gap-6 shadow-2xl border border-[#10B981]/25 relative overflow-hidden">
             <div className="relative z-10 space-y-2 text-center lg:text-left max-w-xl">
-              <div className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest text-[#00D084]">
+              <div className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest text-[#10B981]">
                 <Cpu className="size-4" />
                 <span>{language === "fr" ? "SUR-MESURE & DÉVELOPPEMENT SPÉCIFIQUE" : "BESPOKE & CUSTOM DEVELOPMENT"}</span>
               </div>
@@ -282,7 +282,7 @@ function RobotsPage() {
 
             <Button
               asChild
-              className="relative z-10 neon-btn rounded-2xl px-8 py-3.5 text-xs font-black uppercase tracking-wider transition-all duration-300 hover:scale-105 shrink-0 cursor-pointer text-[#021a11]"
+              className="relative z-10 neon-btn rounded-2xl px-8 py-3.5 text-xs font-black uppercase tracking-wider transition-all duration-300 hover:scale-105 shrink-0 cursor-pointer text-[#031A12]"
             >
               <Link to="/contact" className="flex items-center gap-2">
                 <span>{language === "fr" ? "Demander un Robot Sur-Mesure" : "Request Custom EA"}</span>

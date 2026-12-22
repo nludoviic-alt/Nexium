@@ -239,8 +239,8 @@ export function Mt5SimulatedTradingPhone({
               <span
                 className={`inline-flex items-center gap-2 rounded-full px-3.5 py-1 text-xs font-black uppercase tracking-widest ${
                   isDarkTheme
-                    ? "bg-[#00D084]/10 border border-[#00D084]/30 text-[#00D084]"
-                    : "bg-[#00D084]/15 border border-[#00D084]/30 text-[#059669]"
+                    ? "bg-[#10B981]/10 border border-[#10B981]/30 text-[#10B981]"
+                    : "bg-[#10B981]/15 border border-[#10B981]/30 text-[#059669]"
                 }`}
               >
                 {badge}
@@ -265,12 +265,12 @@ export function Mt5SimulatedTradingPhone({
                 asChild
                 className={`rounded-full px-8 py-3.5 text-xs font-black uppercase tracking-wider shadow-lg cursor-pointer hover:scale-105 transition-all ${
                   isDarkTheme
-                    ? "neon-btn text-[#021a11]"
+                    ? "neon-btn text-[#031A12]"
                     : "bg-[#0d141e] hover:bg-black text-white"
                 }`}
               >
                 <Link to="/robots">
-                  <span>{isDarkTheme ? "inscription Démo" : "DÉCOUVRIR LES STRATÉGIES"}</span>
+                  <span>{isDarkTheme ? "OUVRIR UN COMPTE" : "DÉCOUVRIR LES STRATÉGIES"}</span>
                   <ArrowRight className="size-4 ml-2" />
                 </Link>
               </Button>
@@ -279,7 +279,7 @@ export function Mt5SimulatedTradingPhone({
                 variant="outline"
                 className={`rounded-full px-8 py-3.5 text-xs font-black uppercase tracking-wider cursor-pointer hover:scale-105 transition-all ${
                   isDarkTheme
-                    ? "border-white/20 bg-white/5 text-white hover:bg-white/10 hover:text-[#00D084]"
+                    ? "border-white/20 bg-white/5 text-white hover:bg-white/10 hover:text-[#10B981]"
                     : "border-gray-300 bg-white hover:bg-gray-100 text-gray-900 shadow-sm"
                 }`}
               >
@@ -288,14 +288,15 @@ export function Mt5SimulatedTradingPhone({
             </div>
           </div>
 
-          {/* Right Mobile Phone Showcase Column (Exact Match to User Reference Image) */}
+          {/* Right Mobile Phone Showcase Column (Contained flex layout to avoid right-edge clipping) */}
           <div
             className={`relative flex items-center justify-center ${
               !connectorRight ? "lg:order-1" : "lg:order-2"
             }`}
           >
-            {/* Phone Outer Container */}
-            <div className="relative z-10 w-full max-w-[340px] sm:max-w-[360px]">
+            <div className="relative flex items-center justify-center w-full max-w-[560px]">
+              {/* Phone Outer Container */}
+              <div className="relative z-10 w-full max-w-[330px] sm:max-w-[345px] shrink-0">
               
               {/* Notification Toast */}
               {notification && (
@@ -676,19 +677,19 @@ export function Mt5SimulatedTradingPhone({
               </div>
             </div>
 
-            {/* Connecting Wire + Floating Asset Pills (Harmonized with Luxury Dark Theme) */}
-            <div className="hidden md:flex flex-col gap-4 absolute -right-10 lg:-right-20 top-1/2 -translate-y-1/2 z-20">
+            {/* Connecting Wire + Asset Pills kept cleanly inside column bounds */}
+            <div className="hidden md:flex items-center shrink-0 -ml-2 z-20">
               {/* Connector Wire SVG */}
-              <svg className="absolute -left-16 top-1/2 -translate-y-1/2 w-16 h-32 pointer-events-none overflow-visible">
+              <svg className="w-10 xl:w-12 h-32 pointer-events-none overflow-visible shrink-0" viewBox="0 0 48 128">
                 <path
-                  d="M0 64 C 30 64, 30 20, 64 20"
+                  d="M0 64 C 22 64, 22 24, 48 24"
                   fill="none"
                   stroke="#00cfb4"
                   strokeWidth="2.5"
                   strokeDasharray="4 4"
                 />
                 <path
-                  d="M0 64 C 30 64, 30 108, 64 108"
+                  d="M0 64 C 22 64, 22 104, 48 104"
                   fill="none"
                   stroke="#f43f5e"
                   strokeWidth="2.5"
@@ -697,23 +698,26 @@ export function Mt5SimulatedTradingPhone({
               </svg>
 
               {/* Asset Pills */}
-              {pills.map((pill, idx) => (
-                <div
-                  key={idx}
-                  className="flex items-center gap-3.5 rounded-2xl p-4 sm:p-5 shadow-2xl min-w-[200px] transition-transform hover:scale-105 border border-white/10 backdrop-blur-md"
-                  style={{ background: pill.bgColor, color: pill.textColor }}
-                >
+              <div className="flex flex-col gap-3.5">
+                {pills.map((pill, idx) => (
                   <div
-                    className="flex size-9 sm:size-10 items-center justify-center rounded-full shadow-md text-base font-black"
-                    style={{ backgroundColor: pill.iconBg }}
+                    key={idx}
+                    className="flex items-center gap-3 rounded-2xl px-4 py-3.5 shadow-xl min-w-[156px] xl:min-w-[172px] transition-transform hover:scale-105 border border-white/10 backdrop-blur-md"
+                    style={{ background: pill.bgColor, color: pill.textColor }}
                   >
-                    ✦
+                    <div
+                      className="flex size-8 xl:size-9 items-center justify-center rounded-full shadow-md text-sm font-black shrink-0"
+                      style={{ backgroundColor: pill.iconBg }}
+                    >
+                      ✦
+                    </div>
+                    <span className="text-base xl:text-lg font-black tracking-wider uppercase whitespace-nowrap">
+                      {pill.name}
+                    </span>
                   </div>
-                  <span className="text-xl sm:text-2xl font-black tracking-wider uppercase">
-                    {pill.name}
-                  </span>
-                </div>
-              ))}
+                ))}
+              </div>
+            </div>
             </div>
           </div>
         </div>

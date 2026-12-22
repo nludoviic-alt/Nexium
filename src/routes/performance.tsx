@@ -48,7 +48,7 @@ function PerformancePage() {
       value: "78.4%",
       sub: t.performance.kpi2Sub,
       icon: TrendingUp,
-      color: "text-[#00c853] bg-[#00c853]/10 border-[#00c853]/20",
+      color: "text-[#059669] bg-[#059669]/10 border-[#059669]/20",
     },
     {
       label: t.performance.kpi3Title,
@@ -116,7 +116,7 @@ function PerformancePage() {
             <ul className="mt-6 grid gap-3 sm:grid-cols-2">
               {metrics.map((m) => (
                 <li key={m} className="flex items-center gap-2.5 text-sm text-gray-300 font-medium">
-                  <span className="size-1.5 rounded-full bg-[#00FF66] shadow-[0_0_10px_rgba(0,255,102,0.6)]" />
+                  <span className="size-1.5 rounded-full bg-[#10B981] shadow-[0_0_10px_rgba(16,185,129,0.6)]" />
                   {m}
                 </li>
               ))}
@@ -144,17 +144,17 @@ function PerformancePage() {
                   <Tooltip
                     contentStyle={{
                       background: "#030e06",
-                      border: "1px solid #00FF66",
+                      border: "1px solid #10B981",
                       borderRadius: "1rem",
                       color: "#ffffff",
                       fontSize: 12,
-                      boxShadow: "0 0 25px rgba(0,255,102,0.25)",
+                      boxShadow: "0 0 25px rgba(16,185,129,0.25)",
                     }}
                   />
                   <Bar
                     dataKey="winRate"
                     name={language === "fr" ? "Taux de réussite %" : "Win rate %"}
-                    fill="#00FF66"
+                    fill="#10B981"
                     radius={6}
                   />
                   <Bar
@@ -178,7 +178,7 @@ function PerformancePage() {
       <section className="bg-[#f8f9fc] py-14 px-4 border-t border-b border-gray-200">
         <div className="mx-auto max-w-6xl space-y-10">
           <div>
-            <div className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-[#00c853]">
+            <div className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-[#059669]">
               <Activity className="size-4" />
               <span>{language === "fr" ? "MÉTRIQUES INSTITUTIONNELLES" : "INSTITUTIONAL METRICS"}</span>
             </div>
@@ -240,7 +240,7 @@ function PerformancePage() {
                   <tr className="border-b border-gray-200 text-gray-500 font-bold uppercase tracking-wider">
                     <th className="py-3.5 px-4">{language === "fr" ? "Fonctionnalité" : "Feature"}</th>
                     <th className="py-3.5 px-4">{language === "fr" ? "Exécution Retail Standard" : "Standard Retail Execution"}</th>
-                    <th className="py-3.5 px-4 text-[#00c853] font-black">
+                    <th className="py-3.5 px-4 text-[#059669] font-black">
                       {language === "fr" ? "Infrastructure Nexium FIX API" : "Nexium FIX API Infrastructure"}
                     </th>
                     <th className="py-3.5 px-4 text-right">{language === "fr" ? "Statut" : "Status"}</th>
@@ -252,7 +252,7 @@ function PerformancePage() {
                       <td className="py-4 px-4 font-bold text-gray-900">{row.feature}</td>
                       <td className="py-4 px-4 text-gray-500">{row.retail}</td>
                       <td className="py-4 px-4 font-extrabold text-gray-900 flex items-center gap-2">
-                        <span className="size-2 rounded-full bg-[#00c853]" />
+                        <span className="size-2 rounded-full bg-[#059669]" />
                         {row.pro}
                       </td>
                       <td className="py-4 px-4 text-right">

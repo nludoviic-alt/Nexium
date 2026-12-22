@@ -364,7 +364,7 @@ function RecoveryAssistancePage() {
           {/* ── A. LES 3 ÉTAPES DU PROTOCOLE (Cartes identiques à how-it-works) ── */}
           <div>
             <div className="max-w-2xl mb-12">
-              <span className="text-xs font-extrabold text-[#00c853] uppercase tracking-widest flex items-center gap-2">
+              <span className="text-xs font-extrabold text-[#059669] uppercase tracking-widest flex items-center gap-2">
                 <Zap className="size-4" />
                 <span>{language === "fr" ? "PROTOCOLE D'INTERVENTION" : "RECOVERY WORKFLOW"}</span>
               </span>
@@ -395,12 +395,12 @@ function RecoveryAssistancePage() {
                         <span className="inline-block rounded-full bg-emerald-50 px-3.5 py-1 text-[11px] font-extrabold uppercase tracking-wider text-emerald-800 border border-emerald-100 shadow-2xs">
                           {language === "fr" ? `Étape ${s.n}` : `Step ${s.n}`}
                         </span>
-                        <div className="flex size-12 items-center justify-center rounded-2xl bg-emerald-500/10 text-[#00c853] border border-emerald-500/20 group-hover:bg-[#00c853] group-hover:text-white transition-colors duration-300 shadow-sm">
+                        <div className="flex size-12 items-center justify-center rounded-2xl bg-emerald-500/10 text-[#059669] border border-emerald-500/20 group-hover:bg-[#059669] group-hover:text-white transition-colors duration-300 shadow-sm">
                           <Icon className="size-6" />
                         </div>
                       </div>
 
-                      <h3 className="text-xl font-bold text-gray-900 tracking-tight mt-6 group-hover:text-[#00c853] transition-colors">
+                      <h3 className="text-xl font-bold text-gray-900 tracking-tight mt-6 group-hover:text-[#059669] transition-colors">
                         {s.title}
                       </h3>
 
@@ -442,7 +442,7 @@ function RecoveryAssistancePage() {
                       <span>{language === "fr" ? "PÔLE AUDIT & RECOUVREMENT" : "AUDIT & RECOVERY DESK"}</span>
                     </span>
                     <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wider uppercase bg-emerald-500/15 border border-emerald-400/30 text-emerald-400">
-                      <span className="size-1.5 rounded-full bg-[#00ff66] animate-pulse" />
+                      <span className="size-1.5 rounded-full bg-[#10B981] animate-pulse" />
                       <span>{language === "fr" ? "PRIORITÉ VIP • RAPPEL 2H" : "VIP PRIORITY • 2H CALLBACK"}</span>
                     </span>
                   </div>
@@ -455,7 +455,7 @@ function RecoveryAssistancePage() {
 
                 <div className="flex items-center gap-3 text-xs font-semibold text-slate-300">
                   <span className="flex items-center gap-1.5 bg-slate-900/80 border border-slate-800 px-3 py-1.5 rounded-lg">
-                    <Lock className="size-3.5 text-[#00ff66]" />
+                    <Lock className="size-3.5 text-[#10B981]" />
                     <span>{language === "fr" ? "100% Confidentiel" : "100% Confidential"}</span>
                   </span>
                   <span className="flex items-center gap-1.5 bg-slate-900/80 border border-slate-800 px-3 py-1.5 rounded-lg">
@@ -468,11 +468,11 @@ function RecoveryAssistancePage() {
               {submittedDossierId ? (
                 /* Succès */
                 <div className="bg-[#05080e]/80 border border-emerald-500/30 rounded-2xl p-6 sm:p-8 text-center space-y-4 animate-in fade-in">
-                  <div className="size-14 rounded-full bg-emerald-500/20 text-[#00ff66] flex items-center justify-center mx-auto shadow-[0_0_20px_rgba(0,255,102,0.3)]">
+                  <div className="size-14 rounded-full bg-emerald-500/20 text-[#10B981] flex items-center justify-center mx-auto shadow-[0_0_20px_rgba(16,185,129,0.3)]">
                     <CheckCircle2 className="size-7" />
                   </div>
                   <div className="space-y-1">
-                    <span className="text-xs font-mono font-bold text-[#00ff66] uppercase tracking-wider">
+                    <span className="text-xs font-mono font-bold text-[#10B981] uppercase tracking-wider">
                       {language === "fr" ? "DOSSIER ENREGISTRÉ" : "CASE REGISTERED"}
                     </span>
                     <h4 className="text-lg sm:text-xl font-black text-white">
@@ -495,7 +495,7 @@ function RecoveryAssistancePage() {
                   <div className="pt-1 flex flex-col sm:flex-row items-center justify-center gap-3">
                     <Button
                       asChild
-                      className="bg-[#00ff66] hover:bg-[#00d054] text-black font-black px-5 py-2 rounded-xl text-xs uppercase tracking-wider cursor-pointer"
+                      className="bg-[#10B981] hover:bg-[#34D399] text-black font-black px-5 py-2 rounded-xl text-xs uppercase tracking-wider cursor-pointer"
                     >
                       <Link to="/login">{language === "fr" ? "Accéder à l'Espace Client" : "Go to Client Portal"}</Link>
                     </Button>
@@ -539,7 +539,7 @@ function RecoveryAssistancePage() {
                           placeholder={language === "fr" ? "Nom & Prénom *" : "Full Name *"}
                           value={fullName}
                           onChange={(e) => setFullName(e.target.value)}
-                          className="w-full h-11 pl-10 pr-4 rounded-xl border border-slate-700/80 bg-[#0a1120] text-sm text-white placeholder:text-slate-400 outline-none focus:border-[#00ff66] transition-colors"
+                          className="w-full h-11 pl-10 pr-4 rounded-xl border border-slate-700/80 bg-[#0a1120] text-sm text-white placeholder:text-slate-400 outline-none focus:border-[#10B981] transition-colors"
                         />
                       </div>
 
@@ -553,7 +553,7 @@ function RecoveryAssistancePage() {
                           placeholder={language === "fr" ? "Adresse e-mail *" : "Email address *"}
                           value={email}
                           onChange={(e) => setEmail(e.target.value)}
-                          className="w-full h-11 pl-10 pr-4 rounded-xl border border-slate-700/80 bg-[#0a1120] text-sm text-white placeholder:text-slate-400 outline-none focus:border-[#00ff66] transition-colors"
+                          className="w-full h-11 pl-10 pr-4 rounded-xl border border-slate-700/80 bg-[#0a1120] text-sm text-white placeholder:text-slate-400 outline-none focus:border-[#10B981] transition-colors"
                         />
                       </div>
 
@@ -567,7 +567,7 @@ function RecoveryAssistancePage() {
                           placeholder={language === "fr" ? "N° Téléphone direct (rappel sous 2h) *" : "Phone number (2h callback) *"}
                           value={phone}
                           onChange={(e) => setPhone(e.target.value)}
-                          className="w-full h-11 pl-10 pr-4 rounded-xl border border-slate-700/80 bg-[#0a1120] text-sm text-white placeholder:text-slate-400 outline-none focus:border-[#00ff66] transition-colors"
+                          className="w-full h-11 pl-10 pr-4 rounded-xl border border-slate-700/80 bg-[#0a1120] text-sm text-white placeholder:text-slate-400 outline-none focus:border-[#10B981] transition-colors"
                         />
                       </div>
 
@@ -580,7 +580,7 @@ function RecoveryAssistancePage() {
                           placeholder={language === "fr" ? "Montant approximatif bloqué (ex: 25 000 USD / EUR)" : "Estimated locked amount (e.g. 25,000 USD / EUR)"}
                           value={estimatedAmount}
                           onChange={(e) => setEstimatedAmount(e.target.value)}
-                          className="w-full h-11 pl-10 pr-4 rounded-xl border border-slate-700/80 bg-[#0a1120] text-sm text-white placeholder:text-slate-400 outline-none focus:border-[#00ff66] transition-colors"
+                          className="w-full h-11 pl-10 pr-4 rounded-xl border border-slate-700/80 bg-[#0a1120] text-sm text-white placeholder:text-slate-400 outline-none focus:border-[#10B981] transition-colors"
                         />
                       </div>
                     </div>
@@ -596,7 +596,7 @@ function RecoveryAssistancePage() {
                           placeholder={language === "fr" ? "Plateforme ou courtier concerné (ex: Nom du courtier)" : "Platform or broker name"}
                           value={brokerPlatform}
                           onChange={(e) => setBrokerPlatform(e.target.value)}
-                          className="w-full h-11 pl-10 pr-4 rounded-xl border border-slate-700/80 bg-[#0a1120] text-sm text-white placeholder:text-slate-400 outline-none focus:border-[#00ff66] transition-colors"
+                          className="w-full h-11 pl-10 pr-4 rounded-xl border border-slate-700/80 bg-[#0a1120] text-sm text-white placeholder:text-slate-400 outline-none focus:border-[#10B981] transition-colors"
                         />
                       </div>
 
@@ -607,7 +607,7 @@ function RecoveryAssistancePage() {
                           value={disputeType}
                           onChange={(e) => setDisputeType(e.target.value)}
                           aria-label={language === "fr" ? "Nature du litige" : "Dispute type"}
-                          className="w-full h-11 pl-10 pr-9 rounded-xl border border-slate-700/80 bg-[#0a1120] text-sm text-white outline-none focus:border-[#00ff66] transition-colors cursor-pointer appearance-none"
+                          className="w-full h-11 pl-10 pr-9 rounded-xl border border-slate-700/80 bg-[#0a1120] text-sm text-white outline-none focus:border-[#10B981] transition-colors cursor-pointer appearance-none"
                         >
                           <option value="withdrawal_blocked">
                             {language === "fr" ? "Litige : Refus ou blocage de retrait" : "Dispute: Refused/blocked withdrawal"}
@@ -641,7 +641,7 @@ function RecoveryAssistancePage() {
                           }
                           value={description}
                           onChange={(e) => setDescription(e.target.value)}
-                          className="w-full h-[92px] pl-10 pr-4 py-2 rounded-xl border border-slate-700/80 bg-[#0a1120] text-sm text-white placeholder:text-slate-400 outline-none focus:border-[#00ff66] transition-colors resize-none"
+                          className="w-full h-[92px] pl-10 pr-4 py-2 rounded-xl border border-slate-700/80 bg-[#0a1120] text-sm text-white placeholder:text-slate-400 outline-none focus:border-[#10B981] transition-colors resize-none"
                         />
                       </div>
                     </div>
@@ -652,7 +652,7 @@ function RecoveryAssistancePage() {
                     <button
                       type="submit"
                       disabled={isSubmitting}
-                      className="hero-watch-btn sm:w-auto px-6 h-11 rounded-xl text-xs font-black text-white uppercase tracking-wider shadow-[0_0_18px_rgba(0,208,132,0.3)] flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+                      className="hero-watch-btn sm:w-auto px-6 h-11 rounded-xl text-xs font-black text-white uppercase tracking-wider shadow-[0_0_18px_rgba(16,185,129,0.3)] flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
                     >
                       {isSubmitting ? (
                         <>
@@ -668,7 +668,7 @@ function RecoveryAssistancePage() {
                     </button>
 
                     <div className="flex items-center gap-2 text-[11px] font-mono text-slate-400">
-                      <ShieldCheck className="size-3.5 text-[#00ff66]" />
+                      <ShieldCheck className="size-3.5 text-[#10B981]" />
                       <span>{language === "fr" ? "100% Gratuit · Sans engagement · Traitement sous 2h" : "100% Free · No commitment · 2h Response"}</span>
                     </div>
                   </div>
@@ -680,7 +680,7 @@ function RecoveryAssistancePage() {
           {/* ── C. BANDEAU DE RÉASSURANCE INFÉRIEUR (Exactement comme how-it-works) ── */}
           <div className="rounded-[32px] bg-gradient-to-br from-gray-900 via-gray-900 to-black p-8 sm:p-12 text-white shadow-2xl relative overflow-hidden flex flex-col lg:flex-row lg:items-center justify-between gap-8">
             <div className="space-y-2 max-w-3xl flex-1">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#00ff66]/10 border border-[#00ff66]/30 text-[#00ff66] text-xs font-bold font-mono">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#10B981]/10 border border-[#10B981]/30 text-[#10B981] text-xs font-bold font-mono">
                 <ShieldCheck className="size-4" />
                 <span>{language === "fr" ? "SÉCURITÉ & CONFIDENTIALITÉ GARANTIE" : "GUARANTEED SECURITY & SECRECY"}</span>
               </div>
@@ -698,7 +698,7 @@ function RecoveryAssistancePage() {
 
             <Button
               onClick={scrollToForm}
-              className="bg-[#00ff66] hover:bg-[#00d054] text-black font-black px-8 py-6 rounded-2xl text-sm shadow-[0_0_25px_rgba(0,255,102,0.3)] hover:scale-105 transition cursor-pointer whitespace-nowrap shrink-0"
+              className="bg-[#10B981] hover:bg-[#34D399] text-black font-black px-8 py-6 rounded-2xl text-sm shadow-[0_0_25px_rgba(16,185,129,0.3)] hover:scale-105 transition cursor-pointer whitespace-nowrap shrink-0"
             >
               <span>{language === "fr" ? "Ouvrir mon Dossier" : "Open My Case"}</span>
               <ArrowRight className="size-4 ml-2" />

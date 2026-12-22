@@ -61,7 +61,7 @@ function RobotNotFound() {
         </p>
         <Button
           asChild
-          className="mt-6 bg-[#00ff66] text-black hover:bg-[#00e65c] rounded-2xl px-8 py-3 font-black"
+          className="mt-6 bg-[#10B981] text-black hover:bg-[#34D399] rounded-2xl px-8 py-3 font-black"
         >
           <Link to="/robots">
             {language === "fr" ? "Retour au Catalogue Robots" : "Back to Robots Catalog"}
@@ -89,15 +89,15 @@ function RobotDetail() {
   return (
     <PageShell>
       {/* Dark Hero Section */}
-      <section className="relative w-full bg-gradient-to-b from-[#020d05] via-[#04190c] to-[#020d05] py-16 sm:py-20 border-b border-[#00ff66]/20 text-white overflow-hidden">
-        <div className="absolute top-0 right-0 size-96 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-[#00ff66]/15 via-transparent to-transparent pointer-events-none" />
+      <section className="relative w-full bg-gradient-to-b from-[#020d05] via-[#04190c] to-[#020d05] py-16 sm:py-20 border-b border-[#10B981]/20 text-white overflow-hidden">
+        <div className="absolute top-0 right-0 size-96 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-[#10B981]/15 via-transparent to-transparent pointer-events-none" />
 
         <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 md:px-8 relative z-10">
           <div className="flex flex-wrap gap-2">
             {robot.categories.map((c) => (
               <span
                 key={c}
-                className="rounded-full border border-[#00ff66]/40 bg-[#00ff66]/10 px-3.5 py-1 text-xs font-black uppercase tracking-wider text-[#00ff66] shadow-[0_0_15px_rgba(0,255,102,0.2)]"
+                className="rounded-full border border-[#10B981]/40 bg-[#10B981]/10 px-3.5 py-1 text-xs font-black uppercase tracking-wider text-[#10B981] shadow-[0_0_15px_rgba(16,185,129,0.2)]"
               >
                 {c}
               </span>
@@ -118,7 +118,7 @@ function RobotDetail() {
             <Button
               asChild
               size="lg"
-              className="bg-[#00ff66] text-black hover:bg-[#00e65c] rounded-2xl px-9 py-4 text-sm font-black uppercase tracking-wider shadow-[0_0_25px_rgba(0,255,102,0.4)] hover:scale-105"
+              className="bg-[#10B981] text-black hover:bg-[#34D399] rounded-2xl px-9 py-4 text-sm font-black uppercase tracking-wider shadow-[0_0_25px_rgba(16,185,129,0.4)] hover:scale-105"
             >
               <Link to="/register">
                 <span>{language === "fr" ? "Déployer la Licence EA" : "Deploy EA License"}</span>
@@ -156,7 +156,7 @@ function RobotDetail() {
             ].map((k) => (
               <div
                 key={k.label}
-                className="bg-[#05170b]/90 rounded-2xl p-5 border border-[#00ff66]/20 shadow-md"
+                className="bg-[#05170b]/90 rounded-2xl p-5 border border-[#10B981]/20 shadow-md"
               >
                 <dt className="text-xs font-bold text-gray-400 uppercase tracking-wider">
                   {k.label}
@@ -176,7 +176,7 @@ function RobotDetail() {
             <div className="space-y-10">
               {/* Overview */}
               <div className="bg-white rounded-[32px] p-8 sm:p-10 border border-gray-200/90 shadow-sm space-y-4">
-                <span className="text-xs font-extrabold text-[#00c853] uppercase tracking-widest flex items-center gap-2">
+                <span className="text-xs font-extrabold text-[#059669] uppercase tracking-widest flex items-center gap-2">
                   <Zap className="size-4" />
                   <span>{language === "fr" ? "APERÇU ALGORITHMIQUE" : "ALGORITHMIC OVERVIEW"}</span>
                 </span>
@@ -202,7 +202,7 @@ function RobotDetail() {
                       key={f}
                       className="flex items-center gap-3 text-sm sm:text-base text-gray-800 font-semibold"
                     >
-                      <div className="flex size-6 items-center justify-center rounded-full bg-emerald-50 text-[#00c853] border border-emerald-100 shrink-0">
+                      <div className="flex size-6 items-center justify-center rounded-full bg-emerald-50 text-[#059669] border border-emerald-100 shrink-0">
                         <Check className="size-4 stroke-[3]" />
                       </div>
                       <span>{f}</span>
@@ -243,7 +243,7 @@ function RobotDetail() {
                       className="bg-gray-50 rounded-2xl p-6 border border-gray-200/70"
                     >
                       <div className="flex items-center justify-between border-b border-gray-200 pb-3">
-                        <span className="font-mono text-base font-black text-[#00c853]">
+                        <span className="font-mono text-base font-black text-[#059669]">
                           Build v{c.version}
                         </span>
                         <span className="text-xs font-bold text-gray-400">{c.date}</span>
@@ -260,7 +260,7 @@ function RobotDetail() {
             {/* Right Sidebar Area */}
             <aside className="space-y-6">
               {/* Telemetry Glass Box */}
-              <div className="bg-[#05170b]/95 rounded-[32px] p-8 border border-[#00ff66]/25 shadow-2xl space-y-6 text-white">
+              <div className="bg-[#05170b]/95 rounded-[32px] p-8 border border-[#10B981]/25 shadow-2xl space-y-6 text-white">
                 <div className="flex items-center justify-between">
                   <h3 className="text-xl font-black text-white">
                     {language === "fr" ? "Télémesure Live" : "Live Telemetry"}
@@ -279,7 +279,7 @@ function RobotDetail() {
                       <dt className="text-[10px] font-bold text-gray-400 uppercase tracking-wider">
                         {k.label}
                       </dt>
-                      <dd className="tabular mt-1 text-base font-black text-[#00ff66]">
+                      <dd className="tabular mt-1 text-base font-black text-[#10B981]">
                         {k.value}
                       </dd>
                     </div>
@@ -287,7 +287,7 @@ function RobotDetail() {
                 </dl>
 
                 <div className="flex items-center gap-2 text-xs font-bold text-gray-400">
-                  <CheckCircle2 className="size-4 text-[#00ff66]" />
+                  <CheckCircle2 className="size-4 text-[#10B981]" />
                   <span>{language === "fr" ? "Synchronisation 60s active" : "60s telemetry heartbeat active"}</span>
                 </div>
               </div>

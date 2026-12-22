@@ -81,7 +81,7 @@ function HowItWorksPage() {
         <div className="mx-auto max-w-6xl space-y-16">
           <div>
             <div className="max-w-2xl mb-12">
-              <span className="text-xs font-extrabold text-[#00c853] uppercase tracking-widest flex items-center gap-2">
+              <span className="text-xs font-extrabold text-[#059669] uppercase tracking-widest flex items-center gap-2">
                 <Zap className="size-4" />
                 <span>{language === "fr" ? "PARCOURS D'ACTIVATION" : "ACTIVATION WORKFLOW"}</span>
               </span>
@@ -110,12 +110,12 @@ function HowItWorksPage() {
                         <span className="inline-block rounded-full bg-emerald-50 px-3.5 py-1 text-[11px] font-extrabold uppercase tracking-wider text-emerald-800 border border-emerald-100 shadow-2xs">
                           {language === "fr" ? `Étape ${s.n}` : `Step ${s.n}`}
                         </span>
-                        <div className="flex size-12 items-center justify-center rounded-2xl bg-emerald-500/10 text-[#00c853] border border-emerald-500/20 group-hover:bg-[#00c853] group-hover:text-white transition-colors duration-300 shadow-sm">
+                        <div className="flex size-12 items-center justify-center rounded-2xl bg-emerald-500/10 text-[#059669] border border-emerald-500/20 group-hover:bg-[#059669] group-hover:text-white transition-colors duration-300 shadow-sm">
                           <Icon className="size-6" />
                         </div>
                       </div>
 
-                      <h3 className="text-xl font-bold text-gray-900 tracking-tight mt-6 group-hover:text-[#00c853] transition-colors">
+                      <h3 className="text-xl font-bold text-gray-900 tracking-tight mt-6 group-hover:text-[#059669] transition-colors">
                         {s.title}
                       </h3>
 
@@ -141,7 +141,7 @@ function HowItWorksPage() {
           {/* Bottom Callout */}
           <div className="rounded-[32px] bg-gradient-to-br from-gray-900 via-gray-900 to-black p-8 sm:p-12 text-white shadow-2xl relative overflow-hidden flex flex-col lg:flex-row lg:items-center justify-between gap-8">
             <div className="space-y-2 max-w-3xl flex-1">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#00ff66]/10 border border-[#00ff66]/30 text-[#00ff66] text-xs font-bold font-mono">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#10B981]/10 border border-[#10B981]/30 text-[#10B981] text-xs font-bold font-mono">
                 <ShieldCheck className="size-4" />
                 <span>{language === "fr" ? "SÉCURITÉ GARANTIE" : "GUARANTEED SECURITY"}</span>
               </div>
@@ -154,7 +154,7 @@ function HowItWorksPage() {
             </div>
 
             <Link to="/register" className="shrink-0">
-              <Button className="bg-[#00ff66] hover:bg-[#00d054] text-black font-black px-8 py-6 rounded-2xl text-sm shadow-[0_0_25px_rgba(0,255,102,0.3)] hover:scale-105 transition cursor-pointer whitespace-nowrap">
+              <Button className="bg-[#10B981] hover:bg-[#34D399] text-black font-black px-8 py-6 rounded-2xl text-sm shadow-[0_0_25px_rgba(16,185,129,0.3)] hover:scale-105 transition cursor-pointer whitespace-nowrap">
                 <span>{t.howItWorks.ctaBtn}</span>
                 <ArrowRight className="size-4 ml-2" />
               </Button>

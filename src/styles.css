@@ -71,11 +71,11 @@
   --popover: #12161c;
   --popover-foreground: #f8fafc;
 
-  /* Institutional Emerald (#00D084 / #10b981) */
-  --primary: #00D084;
-  --primary-foreground: #021a11;
-  --accent: #10b981;
-  --accent-foreground: #021a11;
+  /* Institutional Luxury Emerald (#10B981 / #34D399 / #059669) */
+  --primary: #10B981;
+  --primary-foreground: #031A12;
+  --accent: #34D399;
+  --accent-foreground: #031A12;
 
   --secondary: #1e293b;
   --secondary-foreground: #f1f5f9;
@@ -84,47 +84,47 @@
 
   --destructive: #ef4444;
   --destructive-foreground: #ffffff;
-  --success: #00D084;
-  --success-foreground: #021a11;
+  --success: #10B981;
+  --success-foreground: #031A12;
   --warning: #f59e0b;
   --warning-foreground: #021a11;
 
-  --border: rgba(0, 208, 132, 0.15);
-  --input: rgba(0, 208, 132, 0.2);
-  --ring: #00D084;
+  --border: rgba(16, 185, 129, 0.15);
+  --input: rgba(16, 185, 129, 0.2);
+  --ring: #10B981;
 
-  --chart-1: #00D084;
-  --chart-2: #10b981;
+  --chart-1: #10B981;
+  --chart-2: #34D399;
   --chart-3: #059669;
-  --chart-4: #34d399;
+  --chart-4: #6EE7B7;
   --chart-5: #ef4444;
 
   --sidebar: #070d18;
   --sidebar-foreground: #e2e8f0;
-  --sidebar-primary: #00D084;
+  --sidebar-primary: #10B981;
   --sidebar-primary-foreground: #021a11;
   --sidebar-accent: #1e293b;
   --sidebar-accent-foreground: #f8fafc;
-  --sidebar-border: rgba(0, 208, 132, 0.15);
-  --sidebar-ring: #00D084;
+  --sidebar-border: rgba(16, 185, 129, 0.15);
+  --sidebar-ring: #10B981;
 
   --gradient-hero:
     radial-gradient(
       100% 80% at 50% 20%,
-      rgba(0, 208, 132, 0.1),
+      rgba(16, 185, 129, 0.1),
       transparent 70%
     ),
     radial-gradient(
       80% 60% at 10% 40%,
-      rgba(0, 208, 132, 0.05),
+      rgba(16, 185, 129, 0.05),
       transparent 60%
     ),
     radial-gradient(
       80% 60% at 90% 40%,
-      rgba(0, 208, 132, 0.05),
+      rgba(16, 185, 129, 0.05),
       transparent 60%
     );
-  --shadow-glow: 0 0 25px rgba(0, 208, 132, 0.25);
+  --shadow-glow: 0 0 25px rgba(16, 185, 129, 0.25);
 }
 
 @layer base {
@@ -185,28 +185,28 @@
 }
 
 .matrix-grid-bg {
-  background-image: radial-gradient(rgba(0, 208, 132, 0.12) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(16, 185, 129, 0.12) 1px, transparent 1px);
   background-size: 28px 28px;
 }
 
 .neon-btn {
-  background: linear-gradient(135deg, #00D084 0%, #059669 100%);
-  color: #021a11;
+  background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+  color: #031A12;
   font-weight: 700;
-  box-shadow: 0 4px 18px rgba(0, 208, 132, 0.28);
+  box-shadow: 0 4px 18px rgba(16, 185, 129, 0.28);
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .neon-btn:hover {
-  background: linear-gradient(135deg, #10b981 0%, #00D084 100%);
-  box-shadow: 0 6px 24px rgba(0, 208, 132, 0.42);
+  background: linear-gradient(135deg, #34D399 0%, #10B981 100%);
+  box-shadow: 0 6px 24px rgba(16, 185, 129, 0.42);
   transform: translateY(-2px);
 }
 
 .capsule-watch-btn {
   background: rgba(4, 25, 16, 0.85);
-  border: 1px solid rgba(0, 208, 132, 0.35);
-  box-shadow: 0 0 20px rgba(0, 208, 132, 0.18);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.18);
   backdrop-filter: blur(16px);
   color: #ffffff;
   font-weight: 700;
@@ -214,8 +214,8 @@
 }
 
 .capsule-watch-btn:hover {
-  border-color: #00D084;
-  box-shadow: 0 0 30px rgba(0, 208, 132, 0.35);
+  border-color: #10B981;
+  box-shadow: 0 0 30px rgba(16, 185, 129, 0.35);
   background: rgba(6, 35, 22, 0.95);
   transform: translateY(-2px);
 }
@@ -223,13 +223,13 @@
 .glass-card-dark {
   background: rgba(8, 18, 28, 0.75);
   backdrop-filter: blur(20px);
-  border: 1px solid rgba(0, 208, 132, 0.15);
+  border: 1px solid rgba(16, 185, 129, 0.15);
   box-shadow: 0 20px 50px -10px rgba(0, 0, 0, 0.5);
 }
 
 .glass-card-dark:hover {
-  border-color: rgba(0, 208, 132, 0.35);
-  box-shadow: 0 25px 60px -10px rgba(0, 208, 132, 0.1);
+  border-color: rgba(16, 185, 129, 0.35);
+  box-shadow: 0 25px 60px -10px rgba(16, 185, 129, 0.1);
 }
 
 .premium-light-card {
@@ -341,7 +341,7 @@
 .trading-hero__lines {
   z-index: 2;
   opacity: 0.55;
-  background-image: linear-gradient(90deg, transparent 5%, rgba(0, 208, 132, 0.3) 5.07%, transparent 5.14%, transparent 23%, rgba(0, 208, 132, 0.25) 23.07%, transparent 23.14%, transparent 50%, rgba(0, 208, 132, 0.25) 50.07%, transparent 50.14%, transparent 77%, rgba(0, 208, 132, 0.25) 77.07%, transparent 77.14%, transparent 94.86%, rgba(0, 208, 132, 0.3) 94.93%, transparent 95%);
+  background-image: linear-gradient(90deg, transparent 5%, rgba(16, 185, 129, 0.3) 5.07%, transparent 5.14%, transparent 23%, rgba(16, 185, 129, 0.25) 23.07%, transparent 23.14%, transparent 50%, rgba(16, 185, 129, 0.25) 50.07%, transparent 50.14%, transparent 77%, rgba(16, 185, 129, 0.25) 77.07%, transparent 77.14%, transparent 94.86%, rgba(16, 185, 129, 0.3) 94.93%, transparent 95%);
 }
 
 .trading-hero__content {
@@ -361,11 +361,11 @@
 .trading-hero__eyebrow {
   display: inline-flex;
   margin-bottom: 1.15rem;
-  border: 1px solid rgba(0, 208, 132, 0.4);
+  border: 1px solid rgba(16, 185, 129, 0.4);
   border-radius: 999px;
-  background: rgba(0, 208, 132, 0.1);
+  background: rgba(16, 185, 129, 0.1);
   padding: 0.46rem 0.85rem;
-  color: #00D084;
+  color: #10B981;
   font-family: var(--font-mono);
   font-size: 0.67rem;
   font-weight: 800;
@@ -385,7 +385,7 @@
 .trading-hero h1 strong {
   display: block;
   margin-top: 0.22em;
-  color: #00D084;
+  color: #10B981;
   font-weight: 900;
 }
 
@@ -401,20 +401,20 @@
 .trading-hero__cta {
   margin-top: 1.7rem;
   height: auto;
-  border: 1px solid rgba(0, 208, 132, 0.6);
+  border: 1px solid rgba(16, 185, 129, 0.6);
   border-radius: 999px;
-  background: linear-gradient(135deg, #00D084 0%, #059669 100%);
+  background: linear-gradient(135deg, #10B981 0%, #059669 100%);
   padding: 0.85rem 1.35rem;
-  box-shadow: 0 4px 20px rgba(0, 208, 132, 0.28);
-  color: #021a11;
+  box-shadow: 0 4px 20px rgba(16, 185, 129, 0.28);
+  color: #031A12;
   font-size: 0.86rem;
   font-weight: 850;
 }
 
 .trading-hero__cta:hover {
-  background: linear-gradient(135deg, #10b981 0%, #00D084 100%);
-  color: #021a11;
-  box-shadow: 0 6px 28px rgba(0, 208, 132, 0.45);
+  background: linear-gradient(135deg, #34D399 0%, #10B981 100%);
+  color: #031A12;
+  box-shadow: 0 6px 28px rgba(16, 185, 129, 0.45);
 }
 
 .trading-hero__controls {
@@ -437,17 +437,17 @@
   transition: background 180ms ease, border-color 180ms ease;
 }
 
-.trading-hero__controls > button:hover { border-color: #00D084; background: rgba(0,208,132,.15); }
+.trading-hero__controls > button:hover { border-color: #10B981; background: rgba(16,185,129,.15); }
 .trading-hero__indicators { display: flex; gap: 0.45rem; }
 .trading-hero__indicators button { height: .32rem; width: 2.3rem; border-radius: 999px; background: rgba(255,255,255,.45); transition: background 180ms ease; }
-.trading-hero__indicators button.is-active { background: #00D084; box-shadow: 0 0 10px rgba(0,208,132,.6); }
+.trading-hero__indicators button.is-active { background: #10B981; box-shadow: 0 0 10px rgba(16,185,129,.6); }
 
 .trading-hero__timer {
   position: absolute;
   bottom: 4.75rem;
   height: 2px;
   width: 9rem;
-  background: #00D084;
+  background: #10B981;
   animation: slideTimerBar 6s linear forwards;
   opacity: .7;
 }
@@ -475,11 +475,11 @@
 }
 
 .glass-hero-card:hover {
-  border-color: rgba(0, 208, 132, 0.3);
+  border-color: rgba(16, 185, 129, 0.3);
   box-shadow:
     0 30px 60px -12px rgba(0, 0, 0, 0.6),
     inset 0 1px 0 rgba(255, 255, 255, 0.15),
-    0 0 25px rgba(0, 208, 132, 0.12);
+    0 0 25px rgba(16, 185, 129, 0.12);
 }
 
 @keyframes slideTimerBar {
@@ -497,7 +497,7 @@
 
 @keyframes priceFlashUp {
   0% {
-    background-color: rgba(0, 208, 132, 0.18);
+    background-color: rgba(16, 185, 129, 0.18);
   }
   100% {
     background-color: transparent;
@@ -530,7 +530,7 @@
   background: linear-gradient(
     90deg,
     rgba(255, 255, 255, 0) 0%,
-    rgba(0, 208, 132, 0.18) 50%,
+    rgba(16, 185, 129, 0.18) 50%,
     rgba(255, 255, 255, 0) 100%
   );
   background-size: 200% 100%;
@@ -538,11 +538,11 @@
 }
 
 .hero-tab-active {
-  background: linear-gradient(135deg, rgba(0, 208, 132, 0.14) 0%, rgba(2, 35, 20, 0.9) 100%);
-  border-color: rgba(0, 208, 132, 0.45);
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.14) 0%, rgba(2, 35, 20, 0.9) 100%);
+  border-color: rgba(16, 185, 129, 0.45);
   box-shadow:
-    0 0 25px rgba(0, 208, 132, 0.2),
-    inset 0 0 12px rgba(0, 208, 132, 0.1);
+    0 0 25px rgba(16, 185, 129, 0.2),
+    inset 0 0 12px rgba(16, 185, 129, 0.1);
 }
 
 .hero-tab-inactive {
@@ -552,7 +552,7 @@
 
 .hero-tab-inactive:hover {
   background: rgba(8, 25, 16, 0.85);
-  border-color: rgba(0, 208, 132, 0.3);
+  border-color: rgba(16, 185, 129, 0.3);
 }
 
 @keyframes floatSlow {
@@ -587,40 +587,40 @@
   background: linear-gradient(
     135deg,
     rgba(255, 255, 255, 0.08) 0%,
-    rgba(0, 208, 132, 0.04) 50%,
+    rgba(16, 185, 129, 0.04) 50%,
     rgba(3, 20, 14, 0.85) 100%
   );
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
-  border: 1px solid rgba(0, 208, 132, 0.2);
+  border: 1px solid rgba(16, 185, 129, 0.2);
   box-shadow:
     0 30px 60px -12px rgba(0, 0, 0, 0.7),
     inset 0 1px 0 rgba(255, 255, 255, 0.15);
 }
 
 .cryptfy-neon-btn {
-  background: #00D084;
-  color: #021a11;
+  background: #10B981;
+  color: #031A12;
   font-weight: 800;
-  box-shadow: 0 0 25px rgba(0, 208, 132, 0.35);
+  box-shadow: 0 0 25px rgba(16, 185, 129, 0.35);
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .cryptfy-neon-btn:hover {
-  background: #10b981;
-  box-shadow: 0 0 35px rgba(0, 208, 132, 0.55);
+  background: #34D399;
+  box-shadow: 0 0 35px rgba(16, 185, 129, 0.55);
   transform: translateY(-2px) scale(1.02);
 }
 
 @keyframes tradePulse {
   0% {
-    box-shadow: 0 0 0 0 rgba(0, 208, 132, 0.6);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6);
   }
   70% {
-    box-shadow: 0 0 0 12px rgba(0, 208, 132, 0);
+    box-shadow: 0 0 0 12px rgba(16, 185, 129, 0);
   }
   100% {
-    box-shadow: 0 0 0 0 rgba(0, 208, 132, 0);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
   }
 }
 
@@ -652,18 +652,6 @@
   background: #05080e;
 }
 
-@media (min-width: 768px) {
-  .hero-section {
-    min-height: 880px;
-  }
-}
-
-@media (min-width: 1024px) {
-  .hero-section {
-    min-height: 940px;
-  }
-}
-
 .hero-portrait-mask-left {
   mask-image: linear-gradient(to right, rgba(0,0,0,1) 50%, rgba(0,0,0,0.8) 70%, rgba(0,0,0,0) 100%),
               linear-gradient(to top, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 15%, rgba(0,0,0,1) 100%);
@@ -684,15 +672,15 @@
 
 .hero-watch-btn {
   background: linear-gradient(180deg, rgba(4, 30, 18, 0.9) 0%, rgba(2, 16, 10, 0.98) 100%);
-  border: 1px solid rgba(0, 208, 132, 0.5);
-  box-shadow: 0 0 20px rgba(0, 208, 132, 0.25), inset 0 1px 1px rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(16, 185, 129, 0.5);
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.25), inset 0 1px 1px rgba(255, 255, 255, 0.15);
   color: #ffffff;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .hero-watch-btn:hover {
-  border-color: #00D084;
-  box-shadow: 0 0 28px rgba(0, 208, 132, 0.45), inset 0 1px 2px rgba(255, 255, 255, 0.25);
+  border-color: #10B981;
+  box-shadow: 0 0 28px rgba(16, 185, 129, 0.45), inset 0 1px 2px rgba(255, 255, 255, 0.25);
   transform: translateY(-2px) scale(1.02);
 }
 
@@ -703,8 +691,8 @@
 }
 
 .podcast-badge:hover {
-  border-color: rgba(0, 208, 132, 0.5);
-  background: rgba(0, 208, 132, 0.08);
+  border-color: rgba(16, 185, 129, 0.5);
+  background: rgba(16, 185, 129, 0.08);
   transform: translateY(-2px);
 }
 
@@ -761,15 +749,15 @@ img {
 
 /* Default Palette: Harmonized Institutional Palette (Nexium Obsidian & Emerald / Amber / Cyan / Purple) */
 :root, .palette-emerald {
-  --admin-accent-primary: #00D084;
+  --admin-accent-primary: #10B981;
   --admin-accent-secondary: #059669;
-  --admin-accent-hover: #10b981;
-  --admin-accent-glow: rgba(0, 208, 132, 0.18);
-  --admin-accent-border: rgba(0, 208, 132, 0.25);
+  --admin-accent-hover: #34D399;
+  --admin-accent-glow: rgba(16, 185, 129, 0.18);
+  --admin-accent-border: rgba(16, 185, 129, 0.25);
   --admin-card-bg-from: rgba(15, 23, 42, 0.95);
   --admin-card-bg-to: rgba(11, 17, 32, 0.98);
-  --admin-sidebar-active: linear-gradient(135deg, rgba(0, 208, 132, 0.14) 0%, rgba(6, 182, 212, 0.08) 100%);
-  --admin-btn-text: #021a11;
+  --admin-sidebar-active: linear-gradient(135deg, rgba(16, 185, 129, 0.14) 0%, rgba(6, 182, 212, 0.08) 100%);
+  --admin-btn-text: #031A12;
 }
 
 /* Secondary Palette: Sapphire & Cyan (Balanced, non-glare) */

@@ -139,7 +139,7 @@ function FaqPage() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder={t.faq.searchPlaceholder}
-              className="w-full rounded-2xl border-gray-300 bg-white px-12 py-3.5 text-sm sm:text-base text-gray-900 placeholder:text-gray-400 focus:border-[#00ff66] focus:ring-2 focus:ring-[#00ff66]/20 transition-all shadow-sm"
+              className="w-full rounded-2xl border-gray-300 bg-white px-12 py-3.5 text-sm sm:text-base text-gray-900 placeholder:text-gray-400 focus:border-[#10B981] focus:ring-2 focus:ring-[#10B981]/20 transition-all shadow-sm"
             />
           </div>
 
@@ -155,10 +155,10 @@ function FaqPage() {
                   className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
                     isActive
                       ? "bg-black text-white shadow-lg scale-105"
-                      : "bg-white text-gray-700 border border-gray-200/80 hover:bg-gray-100 hover:text-[#00D084] shadow-sm"
+                      : "bg-white text-gray-700 border border-gray-200/80 hover:bg-gray-100 hover:text-[#10B981] shadow-sm"
                   }`}
                 >
-                  <Icon className={`size-4 ${isActive ? "text-[#00ff66]" : "text-gray-500"}`} />
+                  <Icon className={`size-4 ${isActive ? "text-[#10B981]" : "text-gray-500"}`} />
                   <span>{cat.label}</span>
                 </button>
               );
@@ -175,7 +175,7 @@ function FaqPage() {
                     key={f.id}
                     className={`bg-white rounded-2xl border transition-all duration-200 overflow-hidden ${
                       isOpen
-                        ? "border-[#00c853] shadow-md ring-1 ring-[#00c853]/20"
+                        ? "border-[#059669] shadow-md ring-1 ring-[#059669]/20"
                         : "border-gray-200/80 shadow-sm hover:border-gray-300 hover:shadow"
                     }`}
                   >
@@ -184,7 +184,7 @@ function FaqPage() {
                       className="w-full p-6 text-left flex items-start justify-between gap-4 cursor-pointer focus:outline-none"
                     >
                       <div className="flex items-start gap-3.5">
-                        <span className="flex size-7 shrink-0 items-center justify-center rounded-lg bg-emerald-50 text-[#00c853] font-black text-sm mt-0.5 border border-emerald-100">
+                        <span className="flex size-7 shrink-0 items-center justify-center rounded-lg bg-emerald-50 text-[#059669] font-black text-sm mt-0.5 border border-emerald-100">
                           ?
                         </span>
                         <div>
@@ -221,8 +221,8 @@ function FaqPage() {
           </div>
 
           {/* Bottom Support CTA Card */}
-          <div className="mt-14 rounded-3xl bg-gradient-to-r from-[#012812] to-[#00180a] p-8 sm:p-10 text-white flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl border border-[#00ff66]/20 relative overflow-hidden">
-            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_right,_var(--tw-gradient-stops))] from-[#00ff66]/15 via-transparent to-transparent pointer-events-none" />
+          <div className="mt-14 rounded-3xl bg-gradient-to-r from-[#012812] to-[#00180a] p-8 sm:p-10 text-white flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl border border-[#10B981]/20 relative overflow-hidden">
+            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_right,_var(--tw-gradient-stops))] from-[#10B981]/15 via-transparent to-transparent pointer-events-none" />
 
             <div className="relative z-10 space-y-2 text-center sm:text-left">
               <h3 className="text-2xl font-black text-white tracking-tight">
@@ -235,7 +235,7 @@ function FaqPage() {
 
             <Button
               asChild
-              className="relative z-10 bg-[#00ff66] text-black hover:bg-[#00e65c] rounded-xl px-6 py-3.5 text-sm font-black uppercase tracking-wider transition-all shadow-[0_0_20px_rgba(0,255,102,0.4)] shrink-0"
+              className="relative z-10 bg-[#10B981] text-black hover:bg-[#34D399] rounded-xl px-6 py-3.5 text-sm font-black uppercase tracking-wider transition-all shadow-[0_0_20px_rgba(16,185,129,0.4)] shrink-0"
             >
               <Link to="/contact" className="flex items-center gap-2">
                 <span>{t.faq.contactSupportBtn}</span>

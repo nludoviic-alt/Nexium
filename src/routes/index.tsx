@@ -96,7 +96,7 @@ function TradingHero({
           ? "Suivez vos positions, votre exposition et vos performances dans un dashboard clair, conçu pour garder la maîtrise absolue de chaque stratégie."
           : "Monitor live positions, equity exposure, and performance in an executive cockpit built for total strategy mastery.",
       primaryCta: {
-        label: language === "fr" ? "Voir la performance" : "View Performance",
+        label: language === "fr" ? "Voir la Performance" : "View Performance",
         to: "/performance",
       },
       secondaryCta: {
@@ -169,7 +169,7 @@ function TradingHero({
     <section
       onMouseEnter={onMouseEnter}
       onMouseLeave={onMouseLeave}
-      className="hero-section relative flex flex-col justify-between overflow-hidden bg-[#0b0d10] text-white md:min-h-[880px] lg:min-h-[920px]"
+      className="hero-section relative flex flex-col justify-between overflow-hidden bg-[#0b0d10] text-white md:min-h-svh"
     >
       {/* Background SVG Grid & Ambient Glows */}
       <div
@@ -177,14 +177,14 @@ function TradingHero({
         aria-hidden="true"
       >
         <div
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[850px] h-[550px] rounded-full pointer-events-none"
+          className="absolute top-[42%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[520px] rounded-full pointer-events-none"
           style={{
-            background: "radial-gradient(ellipse at center, rgba(0,208,132,0.12) 0%, rgba(0,208,132,0.02) 60%, transparent 80%)",
+            background: "radial-gradient(ellipse at center, rgba(16,185,129,0.11) 0%, rgba(16,185,129,0.025) 55%, transparent 78%)",
             transform: "translate3d(-50%, -50%, 0)",
           }}
         />
         <svg
-          className="absolute inset-0 w-full h-full opacity-35"
+          className="absolute inset-0 w-full h-full opacity-25"
           xmlns="http://www.w3.org/2000/svg"
           preserveAspectRatio="none"
           viewBox="0 0 1440 900"
@@ -194,34 +194,35 @@ function TradingHero({
               id="dotPattern"
               x="0"
               y="0"
-              width="22"
-              height="22"
+              width="24"
+              height="24"
               patternUnits="userSpaceOnUse"
             >
-              <circle cx="2" cy="2" r="1.3" fill="#00D084" opacity="0.3" />
+              <circle cx="2" cy="2" r="1.2" fill="#10B981" opacity="0.3" />
             </pattern>
           </defs>
           <rect width="100%" height="100%" fill="url(#dotPattern)" />
         </svg>
+        <div className="absolute inset-x-0 top-0 h-36 bg-gradient-to-b from-[#0b0d10] via-[#0b0d10]/70 to-transparent" />
       </div>
 
       {/* Mobile Hero Content Container - Clean High-End Luxury Fintech */}
       <div className="relative z-20 flex flex-col items-center justify-center text-center px-4 pt-36 sm:pt-40 pb-8 max-w-sm mx-auto select-none w-full md:hidden">
         <div key={activeSlide} className="animate-hero-fade flex flex-col items-center w-full">
           {/* 1. Refined Minimalist Pill Badge */}
-          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-[#00D084]/[0.07] backdrop-blur-md px-3.5 py-1.5 mb-4 shadow-[0_0_20px_rgba(0,208,132,0.18)]">
-            <span className="size-2 rounded-full bg-[#00D084] shadow-[0_0_8px_#00D084] animate-pulse" />
-            <span className="text-[11px] font-mono font-bold tracking-[0.16em] text-[#00D084] uppercase">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#10B981]/35 bg-[#10B981]/10 backdrop-blur-md px-3.5 py-1.5 mb-5">
+            <span className="size-1.5 rounded-full bg-[#10B981] animate-pulse" />
+            <span className="text-[11px] font-mono font-bold tracking-[0.16em] text-[#10B981] uppercase">
               {currentSlide.badge}
             </span>
           </div>
 
           {/* 2. Crisp Hero Title */}
-          <h1 className="text-[30px] sm:text-[34px] font-black uppercase tracking-tight leading-[1.12] mb-3.5">
-            <span className="block text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">
+          <h1 className="text-[30px] sm:text-[34px] font-black uppercase tracking-tight leading-[1.1] mb-4">
+            <span className="block text-white">
               {currentSlide.titlePrefix}
             </span>
-            <span className="block bg-gradient-to-r from-[#00D084] via-[#2ee29a] to-[#00D084] bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(0,208,132,0.4)]">
+            <span className="block bg-gradient-to-r from-[#10B981] via-[#34d399] to-[#10B981] bg-clip-text text-transparent">
               {currentSlide.titleHighlight}
             </span>
           </h1>
@@ -235,7 +236,7 @@ function TradingHero({
           <div className="flex flex-col items-center justify-center gap-2.5 w-full max-w-[340px] mb-6">
             <Button
               asChild
-              className="h-12 w-full rounded-xl bg-gradient-to-r from-[#00D084] via-[#05e090] to-[#00D084] text-[#041a12] font-black text-xs uppercase tracking-wider shadow-[0_4px_25px_rgba(0,208,132,0.35)] hover:shadow-[0_6px_30px_rgba(0,208,132,0.5)] active:scale-[0.98] transition-all duration-200 border-none group"
+              className="h-12 w-full rounded-full bg-gradient-to-r from-[#10B981] to-[#059669] text-[#031A12] font-black text-xs uppercase tracking-wider shadow-[0_4px_22px_rgba(16,185,129,0.32)] hover:brightness-110 active:scale-[0.98] transition-all duration-200 border-none group"
             >
               <Link to={currentSlide.primaryCta.to} className="flex items-center justify-center gap-2">
                 <span>{currentSlide.primaryCta.label}</span>
@@ -245,7 +246,7 @@ function TradingHero({
             <Button
               asChild
               variant="outline"
-              className="h-12 w-full rounded-xl border border-white/15 bg-white/[0.04] hover:bg-white/[0.08] hover:border-[#00D084]/40 text-white font-bold text-xs uppercase tracking-wider active:scale-[0.98] transition-all duration-200 backdrop-blur-md"
+              className="h-12 w-full rounded-full border border-white/15 bg-white/[0.04] hover:bg-[#10B981]/10 hover:border-[#10B981]/45 text-white font-bold text-xs uppercase tracking-wider active:scale-[0.98] transition-all duration-200 backdrop-blur-md"
             >
               <Link to={currentSlide.secondaryCta.to} className="flex items-center justify-center">
                 <span>{currentSlide.secondaryCta.label}</span>
@@ -266,7 +267,7 @@ function TradingHero({
                 <span
                   className={`block transition-all duration-300 rounded-full ${
                     idx === activeSlide
-                      ? "w-7 h-1.5 bg-[#00D084] shadow-[0_0_10px_rgba(0,208,132,0.8)]"
+                      ? "w-7 h-1.5 bg-[#10B981] shadow-[0_0_10px_rgba(16,185,129,0.65)]"
                       : "w-1.5 h-1.5 bg-white/20 hover:bg-white/40"
                   }`}
                 />
@@ -276,52 +277,47 @@ function TradingHero({
         </div>
       </div>
 
-      {/* Desktop Hero Content Container - Only visible on desktop */}
-      <div className="relative z-20 hidden md:flex flex-col items-center justify-center text-center px-4 pt-32 sm:pt-36 md:pt-40 pb-10 sm:pb-14 max-w-5xl mx-auto select-none w-full">
+      {/* Desktop Hero Content Container - Harmonized with Header & Top Bar */}
+      <div className="relative z-20 hidden md:flex flex-1 flex-col items-center justify-center text-center px-6 md:px-8 pt-36 lg:pt-40 pb-10 lg:pb-12 max-w-5xl mx-auto select-none w-full">
         <div key={activeSlide} className="animate-hero-fade flex flex-col items-center w-full">
-          {/* Animated badge with glow effect */}
-          <div className="relative mb-8">
-            <div className="absolute inset-0 bg-[#00D084]/20 blur-xl rounded-full animate-pulse" />
-            <div className="relative inline-flex items-center gap-2 rounded-full border-2 border-[#00D084] bg-[#00D084]/15 px-5 py-2 text-xs font-black tracking-[0.2em] text-[#00D084] uppercase shadow-[0_0_25px_rgba(0,208,132,0.4)]">
-              <span className="size-2 rounded-full bg-[#00D084] animate-ping" />
-              <span className="relative z-10">{currentSlide.badge}</span>
+          {/* Unified Pill Eyebrow (matches PageHeader & Header tone) */}
+          <div className="mb-6">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#10B981]/35 bg-[#10B981]/10 px-4 py-1.5 text-[11px] font-mono font-bold tracking-[0.18em] text-[#10B981] uppercase backdrop-blur-md">
+              <span className="size-1.5 rounded-full bg-[#10B981] animate-pulse" />
+              <span>{currentSlide.badge}</span>
             </div>
           </div>
 
-          {/* Main heading with gradient text effect */}
-          <h1 className="relative mb-6 text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black uppercase tracking-tight leading-[1.1]">
-            <div className="absolute inset-0 bg-gradient-to-r from-[#00D084]/20 to-transparent blur-2xl" />
-            <span className="relative block text-white mb-2 whitespace-normal sm:whitespace-nowrap">
+          {/* Main Heading with refined emerald gradient */}
+          <h1 className="relative mb-5 text-4xl sm:text-5xl md:text-5xl lg:text-6xl xl:text-[66px] font-black uppercase tracking-tight leading-[1.06]">
+            <span className="block text-white mb-1.5 whitespace-normal sm:whitespace-nowrap">
               {currentSlide.titlePrefix}
             </span>
-            <span className="relative block bg-gradient-to-r from-[#00D084] via-[#00ff66] to-[#00D084] bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(0,208,132,0.5)] whitespace-nowrap">
+            <span className="block bg-gradient-to-r from-[#10B981] via-[#34d399] to-[#10B981] bg-clip-text text-transparent drop-shadow-[0_0_24px_rgba(16,185,129,0.3)] whitespace-nowrap">
               {currentSlide.titleHighlight}
             </span>
           </h1>
 
-          {/* Value proposition with glass effect */}
-          <div className="relative mb-8 p-5 rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 shadow-2xl max-w-2xl">
-            <p className="text-sm sm:text-base md:text-lg text-gray-200 font-medium leading-relaxed sm:leading-[1.75] flex items-center justify-center">
-              {currentSlide.description}
-            </p>
-          </div>
+          {/* Clean, open value proposition (consistent with mobile & secondary pages) */}
+          <p className="mb-8 max-w-2xl text-sm sm:text-base lg:text-[17px] text-slate-300/90 font-normal leading-relaxed">
+            {currentSlide.description}
+          </p>
 
-          {/* Call to Actions with modern card design */}
-          <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-5">
+          {/* Harmonized Pill CTAs (matching Header button geometry) */}
+          <div className="flex flex-wrap items-center justify-center gap-3.5 sm:gap-4">
             <Button
               asChild
-              className="relative rounded-2xl bg-gradient-to-r from-[#00D084] to-[#00ff66] px-8 py-4 text-sm sm:text-base font-black text-black tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_40px_rgba(0,208,132,0.6)] group overflow-hidden"
+              className="relative h-12 rounded-full bg-gradient-to-r from-[#10B981] to-[#059669] px-8 text-sm font-black text-[#031A12] tracking-wide shadow-[0_6px_24px_rgba(16,185,129,0.32)] transition-all duration-200 hover:brightness-110 hover:scale-[1.02] hover:shadow-[0_8px_32px_rgba(16,185,129,0.48)] group overflow-hidden"
             >
               <Link to={currentSlide.primaryCta.to} className="flex items-center gap-2 relative z-10">
-                <span className="relative z-10">{currentSlide.primaryCta.label}</span>
-                <ArrowRight className="size-4 relative z-10 group-hover:translate-x-1 transition-transform" />
-                <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
+                <span>{currentSlide.primaryCta.label}</span>
+                <ArrowRight className="size-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </Button>
             <Button
               asChild
               variant="outline"
-              className="relative rounded-2xl border-2 border-white/20 bg-black/60 backdrop-blur-xl px-7 py-4 text-sm sm:text-base font-bold text-white transition-all duration-300 hover:border-[#00D084]/50 hover:bg-[#00D084]/10 hover:shadow-[0_0_30px_rgba(0,208,132,0.3)] overflow-hidden"
+              className="relative h-12 rounded-full border border-white/15 bg-white/[0.04] backdrop-blur-xl px-7 text-sm font-bold text-slate-100 transition-all duration-200 hover:border-[#10B981]/50 hover:bg-[#10B981]/10 hover:text-[#10B981]"
             >
               <Link to={currentSlide.secondaryCta.to} className="relative z-10">
                 {currentSlide.secondaryCta.label}
@@ -329,18 +325,18 @@ function TradingHero({
             </Button>
           </div>
 
-          {/* Desktop Carousel Indicators with enhanced design */}
-          <div className="mt-10 sm:mt-12 flex items-center justify-center gap-4">
+          {/* Desktop Carousel Indicators */}
+          <div className="mt-8 flex items-center justify-center gap-2.5">
             {slides.map((_, idx) => (
               <button
                 key={idx}
                 type="button"
                 onClick={() => onSelect(idx)}
                 aria-label={`Slide ${idx + 1}`}
-                className={`relative transition-all duration-300 cursor-pointer ${
+                className={`relative transition-all duration-300 cursor-pointer rounded-full ${
                   idx === activeSlide
-                    ? "w-12 h-2 bg-[#00D084] rounded-full shadow-[0_0_15px_rgba(0,208,132,0.6)] scale-110"
-                    : "w-2 h-2 bg-white/30 rounded-full hover:bg-white/50 hover:scale-125"
+                    ? "w-10 h-1.5 bg-[#10B981] shadow-[0_0_12px_rgba(16,185,129,0.55)]"
+                    : "w-2 h-1.5 bg-white/25 hover:bg-white/45"
                 }`}
               />
             ))}
@@ -348,25 +344,25 @@ function TradingHero({
         </div>
       </div>
 
-      {/* BOTTOM 4 STATIC FEATURE ITEMS */}
-      <div className="relative z-20 w-full border-t border-white/10 bg-[#0b0d10]/90 backdrop-blur-md">
-        <div className="mx-auto max-w-[1440px] px-2 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-white/10">
+      {/* BOTTOM 4 STATIC FEATURE ITEMS (Aligned to max-w-7xl header grid) */}
+      <div className="relative z-20 w-full border-t border-white/[0.08] bg-[#0b0d10]/90 backdrop-blur-md">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 md:px-8">
+          <div className="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-white/[0.07]">
             {staticHeroFeatures.map((feat, i) => {
               const IconComponent = feat.icon;
               return (
                 <div
                   key={i}
-                  className="bg-[#0b0d10] group flex items-center justify-start xs:justify-center sm:justify-center gap-3 sm:gap-4 py-4 sm:py-5 lg:py-6 px-3.5 sm:px-5 lg:px-6 transition-all duration-300 hover:bg-[#00D084]/5 cursor-default"
+                  className="group flex flex-col sm:flex-row items-center justify-center sm:justify-start lg:justify-center text-center sm:text-left gap-3 sm:gap-4 py-5 lg:py-7 px-3 sm:px-5 transition-colors duration-200 hover:bg-white/[0.02] cursor-default"
                 >
-                  <div className="size-11 sm:size-12 lg:size-14 rounded-xl sm:rounded-2xl bg-[#00D084]/10 border border-[#00D084]/30 text-[#00D084] flex items-center justify-center shrink-0 group-hover:bg-[#00D084] group-hover:text-black group-hover:border-[#00D084] group-hover:shadow-[0_0_22px_rgba(0,208,132,0.4)] transition-all duration-300">
-                    <IconComponent className="size-5 sm:size-6 lg:size-7" />
+                  <div className="size-11 sm:size-12 lg:size-[52px] rounded-2xl bg-[#10B981]/10 border border-[#10B981]/25 text-[#10B981] flex items-center justify-center shrink-0 group-hover:bg-[#10B981] group-hover:text-[#031A12] group-hover:border-[#10B981] transition-all duration-200">
+                    <IconComponent className="size-5 sm:size-[22px] lg:size-6" />
                   </div>
                   <div className="min-w-0">
-                    <div className="text-[13px] sm:text-base lg:text-lg font-black text-white group-hover:text-[#00D084] transition-colors truncate leading-tight">
+                    <div className="text-sm sm:text-base lg:text-[17px] font-extrabold text-white group-hover:text-[#10B981] transition-colors leading-tight">
                       {feat.title}
                     </div>
-                    <div className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gray-400 group-hover:text-gray-200 transition-colors truncate mt-1">
+                    <div className="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-400 group-hover:text-slate-300 transition-colors leading-snug mt-1">
                       {feat.subtitle}
                     </div>
                   </div>
@@ -412,7 +408,7 @@ function HomePage() {
 
         {/* 2. SECTION: COMMODITIES SIMULATOR SHOWCASE (CLEAN PURE WHITE THEME) */}
         <ScrollReveal className="bg-white">
-          <section className="relative w-full bg-white py-12 sm:py-20 md:py-28 text-gray-900 border-b border-gray-200">
+          <section className="relative w-full bg-white py-12 sm:py-16 md:py-20 text-gray-900 border-b border-gray-200">
             <Suspense
               fallback={
                 <div className="mx-auto min-h-[560px] max-w-7xl animate-pulse rounded-3xl bg-gray-100" />
@@ -495,7 +491,7 @@ function HomePage() {
               <div className="premium-light-card p-8 sm:p-12 md:p-16">
                 <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
                   <div className="flex flex-col items-start text-left">
-                    <span className="inline-flex items-center gap-2 rounded-full bg-[#00D084]/15 border border-[#00D084]/30 px-3.5 py-1 text-xs font-black tracking-widest text-[#059669] uppercase">
+                    <span className="inline-flex items-center gap-2 rounded-full bg-[#10B981]/15 border border-[#10B981]/30 px-3.5 py-1 text-xs font-black tracking-widest text-[#059669] uppercase">
                       {language === "fr" ? "LIQUIDITÉ INSTITUTIONNELLE" : "INSTITUTIONAL LIQUIDITY"}
                     </span>
                     <h2 className="mt-4 text-3xl font-black text-black sm:text-4xl md:text-5xl">
@@ -510,7 +506,7 @@ function HomePage() {
                     </p>
                     <ul className="mt-8 space-y-4 text-base font-semibold text-gray-800">
                       <li className="flex items-center gap-3">
-                        <span className="flex size-6 items-center justify-center rounded-full bg-[#00D084] text-[#021a11] font-extrabold text-xs shadow-sm">
+                        <span className="flex size-6 items-center justify-center rounded-full bg-[#10B981] text-[#031A12] font-extrabold text-xs shadow-sm">
                           ✓
                         </span>
                         <span>
@@ -520,7 +516,7 @@ function HomePage() {
                         </span>
                       </li>
                       <li className="flex items-center gap-3">
-                        <span className="flex size-6 items-center justify-center rounded-full bg-[#00D084] text-[#021a11] font-extrabold text-xs shadow-sm">
+                        <span className="flex size-6 items-center justify-center rounded-full bg-[#10B981] text-[#031A12] font-extrabold text-xs shadow-sm">
                           ✓
                         </span>
                         <span>
@@ -578,7 +574,7 @@ function HomePage() {
                     </h3>
                     <ul className="mt-8 space-y-4 text-base font-semibold text-gray-800">
                       <li className="flex items-center gap-3">
-                        <span className="flex size-6 items-center justify-center rounded-full bg-[#00D084] text-[#021a11] font-extrabold text-xs shadow-sm">
+                        <span className="flex size-6 items-center justify-center rounded-full bg-[#10B981] text-[#031A12] font-extrabold text-xs shadow-sm">
                           ✓
                         </span>
                         <span>
@@ -588,7 +584,7 @@ function HomePage() {
                         </span>
                       </li>
                       <li className="flex items-center gap-3">
-                        <span className="flex size-6 items-center justify-center rounded-full bg-[#00D084] text-[#021a11] font-extrabold text-xs shadow-sm">
+                        <span className="flex size-6 items-center justify-center rounded-full bg-[#10B981] text-[#031A12] font-extrabold text-xs shadow-sm">
                           ✓
                         </span>
                         <span>
@@ -598,7 +594,7 @@ function HomePage() {
                         </span>
                       </li>
                       <li className="flex items-center gap-3">
-                        <span className="flex size-6 items-center justify-center rounded-full bg-[#00D084] text-[#021a11] font-extrabold text-xs shadow-sm">
+                        <span className="flex size-6 items-center justify-center rounded-full bg-[#10B981] text-[#031A12] font-extrabold text-xs shadow-sm">
                           ✓
                         </span>
                         <span>
@@ -631,7 +627,7 @@ function HomePage() {
                     </h3>
                     <ul className="mt-8 space-y-4 text-base font-semibold text-gray-800">
                       <li className="flex items-center gap-3">
-                        <span className="flex size-6 items-center justify-center rounded-full bg-[#00D084] text-[#021a11] font-extrabold text-xs shadow-sm">
+                        <span className="flex size-6 items-center justify-center rounded-full bg-[#10B981] text-[#031A12] font-extrabold text-xs shadow-sm">
                           ✓
                         </span>
                         <span>
@@ -641,7 +637,7 @@ function HomePage() {
                         </span>
                       </li>
                       <li className="flex items-center gap-3">
-                        <span className="flex size-6 items-center justify-center rounded-full bg-[#00D084] text-[#021a11] font-extrabold text-xs shadow-sm">
+                        <span className="flex size-6 items-center justify-center rounded-full bg-[#10B981] text-[#031A12] font-extrabold text-xs shadow-sm">
                           ✓
                         </span>
                         <span>
@@ -651,7 +647,7 @@ function HomePage() {
                         </span>
                       </li>
                       <li className="flex items-center gap-3">
-                        <span className="flex size-6 items-center justify-center rounded-full bg-[#00D084] text-[#021a11] font-extrabold text-xs shadow-sm">
+                        <span className="flex size-6 items-center justify-center rounded-full bg-[#10B981] text-[#031A12] font-extrabold text-xs shadow-sm">
                           ✓
                         </span>
                         <span>
@@ -683,7 +679,7 @@ function HomePage() {
           <section className="relative w-full bg-[#0b0d10] py-12 sm:py-20 md:py-28 text-white border-t border-gray-800/80">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 flex flex-col gap-14">
               <div className="text-center max-w-3xl mx-auto">
-                <span className="text-xs font-extrabold text-[#00D084] uppercase tracking-widest bg-[#00D084]/10 px-4 py-1.5 rounded-full border border-[#00D084]/30">
+                <span className="text-xs font-extrabold text-[#10B981] uppercase tracking-widest bg-[#10B981]/10 px-4 py-1.5 rounded-full border border-[#10B981]/30">
                   {language === "fr"
                     ? "INFRASTRUCTURE TRÈS BASSE LATENCE"
                     : "ULTRA-LOW LATENCY INFRASTRUCTURE"}
@@ -703,17 +699,17 @@ function HomePage() {
               {/* Server Nodes Grid */}
               <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
                 {/* Node 1: New York NY4 */}
-                <div className="glass-card-dark flex flex-col justify-between p-8 rounded-3xl border border-gray-800 hover:border-[#00D084]/60 transition-all group">
+                <div className="glass-card-dark flex flex-col justify-between p-8 rounded-3xl border border-gray-800 hover:border-[#10B981]/60 transition-all group">
                   <div>
                     <div className="flex items-center justify-between">
                       <span className="text-xs font-extrabold text-gray-400 uppercase tracking-wider">
                         {language === "fr" ? "MOTEUR PRINCIPAL NY4" : "PRIMARY ENGINE NY4"}
                       </span>
-                      <span className="flex items-center gap-1.5 rounded-full bg-[#00D084]/20 px-3 py-1 text-[11px] font-extrabold text-[#00D084]">
-                        <span className="size-2 rounded-full bg-[#00D084] animate-pulse" /> &lt; 1ms
+                      <span className="flex items-center gap-1.5 rounded-full bg-[#10B981]/20 px-3 py-1 text-[11px] font-extrabold text-[#10B981]">
+                        <span className="size-2 rounded-full bg-[#10B981] animate-pulse" /> &lt; 1ms
                       </span>
                     </div>
-                    <h3 className="mt-6 text-3xl font-black text-white group-hover:text-[#00D084] transition-colors">
+                    <h3 className="mt-6 text-3xl font-black text-white group-hover:text-[#10B981] transition-colors">
                       Equinix NY4
                     </h3>
                     <p className="mt-1 text-sm font-bold text-gray-400">New York, USA</p>
@@ -730,17 +726,17 @@ function HomePage() {
                 </div>
 
                 {/* Node 2: London LD4 */}
-                <div className="glass-card-dark flex flex-col justify-between p-8 rounded-3xl border border-gray-800 hover:border-[#00D084]/60 transition-all group">
+                <div className="glass-card-dark flex flex-col justify-between p-8 rounded-3xl border border-gray-800 hover:border-[#10B981]/60 transition-all group">
                   <div>
                     <div className="flex items-center justify-between">
                       <span className="text-xs font-extrabold text-gray-400 uppercase tracking-wider">
                         {language === "fr" ? "HUB EUROPÉEN LD4" : "EUROPEAN HUB LD4"}
                       </span>
-                      <span className="flex items-center gap-1.5 rounded-full bg-[#00D084]/20 px-3 py-1 text-[11px] font-extrabold text-[#00D084]">
-                        <span className="size-2 rounded-full bg-[#00D084] animate-pulse" /> &lt; 1ms
+                      <span className="flex items-center gap-1.5 rounded-full bg-[#10B981]/20 px-3 py-1 text-[11px] font-extrabold text-[#10B981]">
+                        <span className="size-2 rounded-full bg-[#10B981] animate-pulse" /> &lt; 1ms
                       </span>
                     </div>
-                    <h3 className="mt-6 text-3xl font-black text-white group-hover:text-[#00D084] transition-colors">
+                    <h3 className="mt-6 text-3xl font-black text-white group-hover:text-[#10B981] transition-colors">
                       Equinix LD4
                     </h3>
                     <p className="mt-1 text-sm font-bold text-gray-400">London, United Kingdom</p>
@@ -757,17 +753,17 @@ function HomePage() {
                 </div>
 
                 {/* Node 3: Tokyo TY3 */}
-                <div className="glass-card-dark flex flex-col justify-between p-8 rounded-3xl border border-gray-800 hover:border-[#00D084]/60 transition-all group">
+                <div className="glass-card-dark flex flex-col justify-between p-8 rounded-3xl border border-gray-800 hover:border-[#10B981]/60 transition-all group">
                   <div>
                     <div className="flex items-center justify-between">
                       <span className="text-xs font-extrabold text-gray-400 uppercase tracking-wider">
                         {language === "fr" ? "HUB ASIE-PACIFIQUE TY3" : "APAC HUB TY3"}
                       </span>
-                      <span className="flex items-center gap-1.5 rounded-full bg-[#00D084]/20 px-3 py-1 text-[11px] font-extrabold text-[#00D084]">
-                        <span className="size-2 rounded-full bg-[#00D084] animate-pulse" /> &lt; 2ms
+                      <span className="flex items-center gap-1.5 rounded-full bg-[#10B981]/20 px-3 py-1 text-[11px] font-extrabold text-[#10B981]">
+                        <span className="size-2 rounded-full bg-[#10B981] animate-pulse" /> &lt; 2ms
                       </span>
                     </div>
-                    <h3 className="mt-6 text-3xl font-black text-white group-hover:text-[#00D084] transition-colors">
+                    <h3 className="mt-6 text-3xl font-black text-white group-hover:text-[#10B981] transition-colors">
                       Equinix TY3
                     </h3>
                     <p className="mt-1 text-sm font-bold text-gray-400">Tokyo, Japan</p>
@@ -792,7 +788,7 @@ function HomePage() {
           <section className="w-full bg-[#f4f6f9] py-12 sm:py-20 md:py-28 text-gray-900 border-t border-gray-200">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 flex flex-col gap-14">
               <div className="text-center max-w-3xl mx-auto">
-                <span className="text-xs font-extrabold text-[#059669] uppercase tracking-widest bg-[#00D084]/15 px-4 py-1.5 rounded-full border border-[#00D084]/30">
+                <span className="text-xs font-extrabold text-[#059669] uppercase tracking-widest bg-[#10B981]/15 px-4 py-1.5 rounded-full border border-[#10B981]/30">
                   {language === "fr"
                     ? "ÉCOSYSTÈME TECHNOLOGIQUE PROPRIÉTAIRE"
                     : "PROPRIETARY TECH ECOSYSTEM"}
@@ -810,7 +806,7 @@ function HomePage() {
                   <div>
                     {/* Functional Status Header Bar */}
                     <div className="flex items-center justify-between mb-6 pb-4 border-b border-gray-100">
-                      <span className="inline-flex items-center gap-1.5 rounded-md bg-[#00D084]/15 px-2.5 py-1 text-[11px] font-black uppercase tracking-wider text-[#059669]">
+                      <span className="inline-flex items-center gap-1.5 rounded-md bg-[#10B981]/15 px-2.5 py-1 text-[11px] font-black uppercase tracking-wider text-[#059669]">
                         {language === "fr" ? "ROUTAGE DYNAMIQUE" : "DYNAMIC ROUTING"}
                       </span>
                       <span className="flex items-center gap-1.5 text-[11px] font-extrabold text-gray-500 font-mono">
@@ -840,7 +836,7 @@ function HomePage() {
                   <div>
                     {/* Functional Status Header Bar */}
                     <div className="flex items-center justify-between mb-6 pb-4 border-b border-gray-100">
-                      <span className="inline-flex items-center gap-1.5 rounded-md bg-[#00D084]/15 px-2.5 py-1 text-[11px] font-black uppercase tracking-wider text-[#059669]">
+                      <span className="inline-flex items-center gap-1.5 rounded-md bg-[#10B981]/15 px-2.5 py-1 text-[11px] font-black uppercase tracking-wider text-[#059669]">
                         {language === "fr" ? "SÉCURITÉ DU CAPITAL" : "CAPITAL SHIELD"}
                       </span>
                       <span className="flex items-center gap-1.5 text-[11px] font-extrabold text-gray-500 font-mono">
@@ -870,7 +866,7 @@ function HomePage() {
                   <div>
                     {/* Functional Status Header Bar */}
                     <div className="flex items-center justify-between mb-6 pb-4 border-b border-gray-100">
-                      <span className="inline-flex items-center gap-1.5 rounded-md bg-[#00D084]/15 px-2.5 py-1 text-[11px] font-black uppercase tracking-wider text-[#059669]">
+                      <span className="inline-flex items-center gap-1.5 rounded-md bg-[#10B981]/15 px-2.5 py-1 text-[11px] font-black uppercase tracking-wider text-[#059669]">
                         {language === "fr" ? "MÉTRIQUES DE FLUX" : "TELEMETRY FEED"}
                       </span>
                       <span className="flex items-center gap-1.5 text-[11px] font-extrabold text-gray-500 font-mono">
@@ -905,7 +901,7 @@ function HomePage() {
           <section className="relative w-full bg-[#0b0d10] py-12 sm:py-20 md:py-28 text-white border-t border-gray-800/80">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 flex flex-col gap-14">
               <div className="text-center max-w-3xl mx-auto">
-                <span className="text-xs font-extrabold text-[#00D084] uppercase tracking-widest bg-[#00D084]/10 px-4 py-1.5 rounded-full border border-[#00D084]/30">
+                <span className="text-xs font-extrabold text-[#10B981] uppercase tracking-widest bg-[#10B981]/10 px-4 py-1.5 rounded-full border border-[#10B981]/30">
                   {language === "fr" ? "DÉPLOIEMENT RAPIDE" : "FAST ONBOARDING"}
                 </span>
                 <h2 className="mt-5 text-4xl font-black tracking-tight text-white sm:text-5xl md:text-6xl leading-tight">
@@ -917,10 +913,10 @@ function HomePage() {
 
               {/* 4 Steps Grid */}
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-                <div className="glass-card-dark flex flex-col justify-between p-8 rounded-3xl border border-gray-800 relative group hover:border-[#00D084]/50 transition-all">
+                <div className="glass-card-dark flex flex-col justify-between p-8 rounded-3xl border border-gray-800 relative group hover:border-[#10B981]/50 transition-all">
                   <div>
-                    <span className="text-4xl font-black text-[#00D084]">01</span>
-                    <h3 className="mt-4 text-xl font-black text-white group-hover:text-[#00D084] transition-colors">
+                    <span className="text-4xl font-black text-[#10B981]">01</span>
+                    <h3 className="mt-4 text-xl font-black text-white group-hover:text-[#10B981] transition-colors">
                       {language === "fr" ? "Création Espace Client" : "Create Client Account"}
                     </h3>
                     <p className="mt-3 text-xs font-medium text-gray-300 leading-relaxed">
@@ -931,10 +927,10 @@ function HomePage() {
                   </div>
                 </div>
 
-                <div className="glass-card-dark flex flex-col justify-between p-8 rounded-3xl border border-gray-800 relative group hover:border-[#00D084]/50 transition-all">
+                <div className="glass-card-dark flex flex-col justify-between p-8 rounded-3xl border border-gray-800 relative group hover:border-[#10B981]/50 transition-all">
                   <div>
-                    <span className="text-4xl font-black text-[#00D084]">02</span>
-                    <h3 className="mt-4 text-xl font-black text-white group-hover:text-[#00D084] transition-colors">
+                    <span className="text-4xl font-black text-[#10B981]">02</span>
+                    <h3 className="mt-4 text-xl font-black text-white group-hover:text-[#10B981] transition-colors">
                       {language === "fr" ? "Connexion Terminal MT5" : "Connect MT5 Terminal"}
                     </h3>
                     <p className="mt-3 text-xs font-medium text-gray-300 leading-relaxed">
@@ -945,10 +941,10 @@ function HomePage() {
                   </div>
                 </div>
 
-                <div className="glass-card-dark flex flex-col justify-between p-8 rounded-3xl border border-gray-800 relative group hover:border-[#00D084]/50 transition-all">
+                <div className="glass-card-dark flex flex-col justify-between p-8 rounded-3xl border border-gray-800 relative group hover:border-[#10B981]/50 transition-all">
                   <div>
-                    <span className="text-4xl font-black text-[#00D084]">03</span>
-                    <h3 className="mt-4 text-xl font-black text-white group-hover:text-[#00D084] transition-colors">
+                    <span className="text-4xl font-black text-[#10B981]">03</span>
+                    <h3 className="mt-4 text-xl font-black text-white group-hover:text-[#10B981] transition-colors">
                       {language === "fr" ? "Activation Robot IA" : "Activate Expert Advisor"}
                     </h3>
                     <p className="mt-3 text-xs font-medium text-gray-300 leading-relaxed">
@@ -959,10 +955,10 @@ function HomePage() {
                   </div>
                 </div>
 
-                <div className="glass-card-dark flex flex-col justify-between p-8 rounded-3xl border border-gray-800 relative group hover:border-[#00D084]/50 transition-all">
+                <div className="glass-card-dark flex flex-col justify-between p-8 rounded-3xl border border-gray-800 relative group hover:border-[#10B981]/50 transition-all">
                   <div>
-                    <span className="text-4xl font-black text-[#00D084]">04</span>
-                    <h3 className="mt-4 text-xl font-black text-white group-hover:text-[#00D084] transition-colors">
+                    <span className="text-4xl font-black text-[#10B981]">04</span>
+                    <h3 className="mt-4 text-xl font-black text-white group-hover:text-[#10B981] transition-colors">
                       {language === "fr" ? "Suivi Télémétrique" : "Live Telemetry & Control"}
                     </h3>
                     <p className="mt-3 text-xs font-medium text-gray-300 leading-relaxed">
@@ -977,7 +973,7 @@ function HomePage() {
               <div className="text-center">
                 <Button
                   asChild
-                  className="neon-btn rounded-full px-12 py-4 text-sm font-extrabold uppercase tracking-wider text-[#021a11]"
+                  className="neon-btn rounded-full px-6 sm:px-10 py-3.5 sm:py-4 text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#031A12] max-w-full"
                 >
                   <Link to="/robots">
                     {language === "fr"
@@ -996,7 +992,7 @@ function HomePage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
               {/* Left Column (7 Cols): Headline & Subtitle Card */}
               <div className="lg:col-span-7 flex flex-col items-start text-left">
-                <span className="inline-flex items-center gap-2 rounded-full bg-[#00D084]/15 border border-[#00D084]/35 px-4 py-1.5 text-xs font-black uppercase tracking-widest text-[#059669] shadow-sm">
+                <span className="inline-flex items-center gap-2 rounded-full bg-[#10B981]/15 border border-[#10B981]/35 px-4 py-1.5 text-xs font-black uppercase tracking-widest text-[#059669] shadow-sm">
                   <span className="size-2 rounded-full bg-[#059669] animate-pulse" />
                   {language === "fr" ? "EXPERT ADVISORS MT5" : "MT5 EXPERT ADVISORS"}
                 </span>
@@ -1019,7 +1015,7 @@ function HomePage() {
 
                 {/* Elegant Light Description Card */}
                 <div className="mt-5 rounded-2xl border border-gray-200/90 bg-gray-50/90 p-4 sm:p-4.5 text-sm sm:text-base text-gray-700 font-medium leading-relaxed shadow-sm flex items-center gap-3.5 w-full max-w-2xl">
-                  <div className="size-8 rounded-full bg-[#00D084]/15 border border-[#00D084]/30 flex items-center justify-center shrink-0">
+                  <div className="size-8 rounded-full bg-[#10B981]/15 border border-[#10B981]/30 flex items-center justify-center shrink-0">
                     <span className="size-2.5 rounded-full bg-[#059669] animate-pulse" />
                   </div>
                   <p className="m-0 font-medium text-gray-700">
@@ -1049,7 +1045,7 @@ function HomePage() {
                     <span>
                       {language === "fr" ? "EXPLORER LES ROBOTS MT5" : "EXPLORE MT5 ROBOTS"}
                     </span>
-                    <ArrowRight className="size-4 text-[#00D084]" />
+                    <ArrowRight className="size-4 text-[#10B981]" />
                   </Link>
                 </Button>
                 <Button

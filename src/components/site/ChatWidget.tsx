@@ -75,7 +75,7 @@ const INTENTS: Intent[] = [
     keywords: ["compte", "account", "register", "inscription", "ouvrir", "open", "commencer", "start"],
     textFr: "Vous pouvez vous inscrire ou associer votre terminal MetaTrader 5 en moins de 2 minutes.",
     textEn: "You can register your account or link your MetaTrader 5 terminal in under 2 minutes with instant verification.",
-    ctaLabelFr: "inscription",
+    ctaLabelFr: "Inscription",
     ctaLabelEn: "Open Account",
     ctaTo: "/register",
   },
@@ -158,6 +158,7 @@ function findAnswer(query: string, lang: "fr" | "en"): {
 export function ChatWidget() {
   const { language } = useLanguage();
   const [isOpen, setIsOpen] = useState(false);
+  const [isAtTop, setIsAtTop] = useState(true);
   const [draft, setDraft] = useState("");
   const [isTyping, setIsTyping] = useState(false);
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -196,6 +197,13 @@ export function ChatWidget() {
         ];
 
   const [messages, setMessages] = useState<ChatMessage[]>([]);
+
+  useEffect(() => {
+    const onScroll = () => setIsAtTop(window.scrollY < 160);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   useEffect(() => {
     if (messages.length === 0 || (messages.length === 1 && messages[0].role === "bot")) {
@@ -455,10 +463,10 @@ export function ChatWidget() {
   const isLiveWithAdvisor = liveThread && liveThread.status === "ACTIVE";
 
   return (
-    <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-2 pointer-events-auto">
+    <div className="fixed bottom-4 right-3.5 sm:right-5 z-50 flex flex-col items-end gap-2 pointer-events-auto">
       {/* Expanded chat window */}
       {isOpen && (
-        <div className="flex h-[550px] max-h-[82vh] w-[385px] max-w-[94vw] flex-col overflow-hidden rounded-[26px] border border-[#00D084]/35 bg-[#070b14]/98 shadow-[0_25px_60px_rgba(0,0,0,0.85)] backdrop-blur-2xl mb-2 animate-in fade-in slide-in-from-bottom-4 duration-300">
+        <div className="flex h-[550px] max-h-[82vh] w-[385px] max-w-[94vw] flex-col overflow-hidden rounded-[26px] border border-[#10B981]/35 bg-[#070b14]/98 shadow-[0_25px_60px_rgba(0,0,0,0.85)] backdrop-blur-2xl mb-2 animate-in fade-in slide-in-from-bottom-4 duration-300">
           {/* Header */}
           <div className="flex items-center justify-between border-b border-slate-800/80 px-4 py-3.5 bg-[#05080e]/95">
             <div className="flex items-center gap-3">
@@ -468,9 +476,9 @@ export function ChatWidget() {
                   <span className="absolute -top-0.5 -right-0.5 size-2 rounded-full bg-emerald-400 animate-pulse" />
                 </span>
               ) : (
-                <span className="relative flex size-9 items-center justify-center rounded-2xl bg-[#00D084]/15 border border-[#00D084]/35 text-[#00D084] shadow-[0_0_15px_rgba(0,208,132,0.15)]">
+                <span className="relative flex size-9 items-center justify-center rounded-2xl bg-[#10B981]/15 border border-[#10B981]/35 text-[#10B981] shadow-[0_0_15px_rgba(16,185,129,0.15)]">
                   <Bot className="size-4.5" />
-                  <span className="absolute -top-0.5 -right-0.5 size-2 rounded-full bg-[#00D084] animate-pulse" />
+                  <span className="absolute -top-0.5 -right-0.5 size-2 rounded-full bg-[#10B981] animate-pulse" />
                 </span>
               )}
 
@@ -486,12 +494,12 @@ export function ChatWidget() {
                   ) : (
                     <>
                       Nexium AI Assistant
-                      <Sparkles className="size-3 text-[#00D084]" />
+                      <Sparkles className="size-3 text-[#10B981]" />
                     </>
                   )}
                 </p>
                 <p className="flex items-center gap-1.5 text-[10px] font-semibold text-slate-400">
-                  <span className="size-1.5 rounded-full bg-[#00D084]" />
+                  <span className="size-1.5 rounded-full bg-[#10B981]" />
                   {isLiveWithAdvisor
                     ? "Session en direct sécurisée"
                     : language === "fr"
@@ -555,7 +563,7 @@ export function ChatWidget() {
                 <div
                   className={`max-w-[88%] rounded-2xl px-4 py-3 text-xs leading-relaxed font-medium shadow-md ${
                     m.role === "user"
-                      ? "rounded-br-none bg-[#00D084] text-[#021a11] font-bold shadow-[0_2px_10px_rgba(0,208,132,0.2)]"
+                      ? "rounded-br-none bg-[#10B981] text-[#031A12] font-bold shadow-[0_2px_10px_rgba(16,185,129,0.2)]"
                       : "rounded-bl-none bg-slate-900/90 border border-slate-800 text-slate-200"
                   }`}
                 >
@@ -564,7 +572,7 @@ export function ChatWidget() {
                   {/* Inline Operator Transmission Card */}
                   {m.isOperatorPrompt && !m.operatorSubmitted && (
                     <div className="mt-3 pt-3 border-t border-slate-800 space-y-2">
-                      <div className="flex items-center gap-1.5 text-[11px] font-black uppercase text-[#00D084]">
+                      <div className="flex items-center gap-1.5 text-[11px] font-black uppercase text-[#10B981]">
                         <Headphones className="size-3.5" />
                         <span>
                           {language === "fr" ? "Transfert Opérateur Direct" : "Live Operator Handoff"}
@@ -594,13 +602,13 @@ export function ChatWidget() {
                               ? "Votre e-mail ou tél. (ex: +33...)"
                               : "Your email or phone number"
                           }
-                          className="w-full bg-[#05080e] border border-slate-700 rounded-lg px-2.5 py-1.5 text-[11px] text-white placeholder:text-slate-500 focus:border-[#00D084] outline-none"
+                          className="w-full bg-[#05080e] border border-slate-700 rounded-lg px-2.5 py-1.5 text-[11px] text-white placeholder:text-slate-500 focus:border-[#10B981] outline-none"
                         />
                         <button
                           type="button"
                           disabled={isSendingToOperator}
                           onClick={() => handleOperatorSubmit(m.id, m.userQuery)}
-                          className="w-full bg-[#00D084] hover:bg-[#00b070] text-black font-extrabold text-[11px] py-1.5 rounded-lg flex items-center justify-center gap-1.5 transition-all cursor-pointer shadow-sm"
+                          className="w-full bg-[#10B981] hover:bg-[#059669] text-black font-extrabold text-[11px] py-1.5 rounded-lg flex items-center justify-center gap-1.5 transition-all cursor-pointer shadow-sm"
                         >
                           {isSendingToOperator ? (
                             <Loader2 className="size-3 animate-spin text-black" />
@@ -622,7 +630,7 @@ export function ChatWidget() {
                   )}
 
                   {m.operatorSubmitted && (
-                    <div className="mt-2.5 flex items-center gap-1.5 text-[10px] font-bold text-[#00D084] bg-[#00D084]/10 p-1.5 rounded-lg border border-[#00D084]/20">
+                    <div className="mt-2.5 flex items-center gap-1.5 text-[10px] font-bold text-[#10B981] bg-[#10B981]/10 p-1.5 rounded-lg border border-[#10B981]/20">
                       <CheckCircle2 className="size-3" />
                       <span>
                         {language === "fr" ? "Demande en file d'attente Desk" : "Queued in Desk"}
@@ -635,7 +643,7 @@ export function ChatWidget() {
                   <Link
                     to={m.ctaTo}
                     onClick={() => setIsOpen(false)}
-                    className="mt-2 inline-flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wider text-[#00D084] hover:underline bg-[#00D084]/10 px-3 py-1 rounded-full border border-[#00D084]/30 hover:bg-[#00D084]/20 transition-all"
+                    className="mt-2 inline-flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wider text-[#10B981] hover:underline bg-[#10B981]/10 px-3 py-1 rounded-full border border-[#10B981]/30 hover:bg-[#10B981]/20 transition-all"
                   >
                     {m.ctaLabel}
                     <ArrowRight className="size-3" />
@@ -667,7 +675,7 @@ export function ChatWidget() {
                     <div
                       className={`max-w-[88%] rounded-2xl px-4 py-3 text-xs leading-relaxed font-medium shadow-md ${
                         isVisitor
-                          ? "rounded-br-none bg-[#00D084] text-[#021a11] font-bold"
+                          ? "rounded-br-none bg-[#10B981] text-[#031A12] font-bold"
                           : "rounded-bl-none bg-emerald-950/70 border border-emerald-500/40 text-emerald-100"
                       }`}
                     >
@@ -683,9 +691,9 @@ export function ChatWidget() {
 
             {isTyping && (
               <div className="flex items-center gap-1.5 rounded-2xl rounded-bl-none bg-slate-900/90 border border-slate-800 px-4 py-3 w-fit">
-                <span className="size-1.5 rounded-full bg-[#00D084] animate-bounce [animation-delay:-0.3s]" />
-                <span className="size-1.5 rounded-full bg-[#00D084] animate-bounce [animation-delay:-0.15s]" />
-                <span className="size-1.5 rounded-full bg-[#00D084] animate-bounce" />
+                <span className="size-1.5 rounded-full bg-[#10B981] animate-bounce [animation-delay:-0.3s]" />
+                <span className="size-1.5 rounded-full bg-[#10B981] animate-bounce [animation-delay:-0.15s]" />
+                <span className="size-1.5 rounded-full bg-[#10B981] animate-bounce" />
               </div>
             )}
 
@@ -696,7 +704,7 @@ export function ChatWidget() {
                   <button
                     key={q}
                     onClick={() => sendMessage(q)}
-                    className="rounded-xl border border-slate-800 bg-slate-900/80 hover:bg-slate-800 hover:border-[#00D084]/50 px-3 py-1.5 text-[11px] font-semibold text-slate-300 hover:text-[#00D084] transition-all cursor-pointer shadow-sm text-left"
+                    className="rounded-xl border border-slate-800 bg-slate-900/80 hover:bg-slate-800 hover:border-[#10B981]/50 px-3 py-1.5 text-[11px] font-semibold text-slate-300 hover:text-[#10B981] transition-all cursor-pointer shadow-sm text-left"
                   >
                     {q}
                   </button>
@@ -724,12 +732,12 @@ export function ChatWidget() {
                     ? "Posez une question ou demandez un opérateur..."
                     : "Ask a question or request an operator..."
                 }
-                className="flex-1 rounded-xl border border-slate-800 bg-slate-900/90 px-3.5 py-2.5 text-xs text-white placeholder:text-slate-500 focus:border-[#00D084] focus:outline-none transition-colors font-medium"
+                className="flex-1 rounded-xl border border-slate-800 bg-slate-900/90 px-3.5 py-2.5 text-xs text-white placeholder:text-slate-500 focus:border-[#10B981] focus:outline-none transition-colors font-medium"
               />
               <button
                 type="submit"
                 aria-label="Send message"
-                className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-[#00D084] text-[#021a11] hover:bg-[#10b981] hover:scale-105 transition-all font-black cursor-pointer shadow-[0_2px_10px_rgba(0,208,132,0.25)]"
+                className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-[#10B981] text-[#031A12] hover:bg-[#34D399] hover:scale-105 transition-all font-black cursor-pointer shadow-[0_2px_10px_rgba(16,185,129,0.25)]"
               >
                 <Send className="size-4" />
               </button>
@@ -741,12 +749,14 @@ export function ChatWidget() {
       {/* Floating Trigger Button */}
       {!isOpen && (
         <div
-          className="flex flex-col items-end gap-2 group cursor-pointer"
+          className="relative flex items-center justify-end gap-2 group cursor-pointer"
           onClick={() => setIsOpen(true)}
         >
-          {/* Ambient Prompt Pill */}
-          <div className="hidden sm:flex items-center gap-2 bg-[#070b14]/95 text-slate-200 text-xs font-semibold px-3.5 py-1.5 rounded-full shadow-2xl border border-[#00D084]/25 backdrop-blur-md group-hover:border-[#00D084] group-hover:shadow-[0_0_20px_rgba(0,208,132,0.2)] transition-all">
-            <span className="size-1.5 rounded-full bg-[#00D084] animate-pulse" />
+          {/* Ambient Prompt Pill — revealed on hover so it never overlaps hero bottom-bar content */}
+          <div
+            className="hidden sm:flex items-center gap-2 bg-[#0b0d10]/95 text-slate-200 text-xs font-semibold px-3.5 py-1.5 rounded-full shadow-2xl border border-[#10B981]/25 backdrop-blur-md group-hover:border-[#10B981] group-hover:shadow-[0_0_20px_rgba(16,185,129,0.2)] transition-all duration-200 whitespace-nowrap opacity-0 translate-x-2 pointer-events-none group-hover:opacity-100 group-hover:translate-x-0"
+          >
+            <span className="size-1.5 rounded-full bg-[#10B981] animate-pulse" />
             <span>
               {language === "fr" ? "Besoin d'aide ?" : "Need help?"}
             </span>
@@ -754,12 +764,13 @@ export function ChatWidget() {
 
           {/* Floating Action Button */}
           <button
+            type="button"
             aria-label="Open chat"
-            className="flex size-14 items-center justify-center rounded-2xl bg-[#070b14] text-white shadow-[0_10px_30px_rgba(0,0,0,0.8)] border border-[#00D084]/35 hover:border-[#00D084] hover:scale-110 hover:shadow-[0_0_20px_rgba(0,208,132,0.35)] transition-all cursor-pointer relative overflow-hidden group/btn"
+            className="flex size-11 sm:size-12 items-center justify-center rounded-2xl bg-[#070b14] text-white shadow-[0_10px_30px_rgba(0,0,0,0.8)] border border-[#10B981]/35 hover:border-[#10B981] hover:scale-105 hover:shadow-[0_0_20px_rgba(16,185,129,0.35)] transition-all cursor-pointer relative overflow-hidden group/btn shrink-0"
           >
-            <div className="absolute inset-0 bg-gradient-to-tr from-[#00D084]/15 via-transparent to-transparent pointer-events-none" />
-            <MessageSquare className="size-6 text-[#00D084] group-hover/btn:scale-110 transition-transform" />
-            <span className="absolute top-2 right-2 size-2 rounded-full bg-[#00D084] ring-2 ring-[#070b14] animate-pulse" />
+            <div className="absolute inset-0 bg-gradient-to-tr from-[#10B981]/15 via-transparent to-transparent pointer-events-none" />
+            <MessageSquare className="size-5 text-[#10B981] group-hover/btn:scale-110 transition-transform" />
+            <span className="absolute top-1.5 right-1.5 size-2 rounded-full bg-[#10B981] ring-2 ring-[#070b14] animate-pulse" />
           </button>
         </div>
       )}

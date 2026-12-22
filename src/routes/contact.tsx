@@ -299,18 +299,18 @@ function ContactPage() {
           {contactChannels.map((c) => (
             <div
               key={c.title}
-              className="glass-card-dark rounded-3xl p-6 border border-white/10 hover:border-[#00ff66]/50 transition-all duration-300 shadow-xl group relative overflow-hidden text-center sm:text-left"
+              className="glass-card-dark rounded-3xl p-6 border border-white/10 hover:border-[#10B981]/50 transition-all duration-300 shadow-xl group relative overflow-hidden text-center sm:text-left"
             >
               <div className="flex items-center justify-between">
-                <span className="flex size-11 items-center justify-center rounded-2xl bg-[#00ff66]/10 border border-[#00ff66]/30 text-[#00ff66] shadow-[0_0_20px_rgba(0,255,102,0.2)] group-hover:scale-110 transition-transform">
+                <span className="flex size-11 items-center justify-center rounded-2xl bg-[#10B981]/10 border border-[#10B981]/30 text-[#10B981] shadow-[0_0_20px_rgba(16,185,129,0.2)] group-hover:scale-110 transition-transform">
                   <c.icon className="size-5" />
                 </span>
-                <span className="rounded-full bg-[#00ff66]/10 border border-[#00ff66]/30 px-3 py-1 text-[10px] font-black text-[#00ff66] font-mono">
+                <span className="rounded-full bg-[#10B981]/10 border border-[#10B981]/30 px-3 py-1 text-[10px] font-black text-[#10B981] font-mono">
                   {c.badge}
                 </span>
               </div>
 
-              <h3 className="mt-4 text-sm font-black text-white group-hover:text-[#00ff66] transition-colors">
+              <h3 className="mt-4 text-sm font-black text-white group-hover:text-[#10B981] transition-colors">
                 {c.title}
               </h3>
               <p className="mt-1 text-xs text-gray-400 font-medium">
@@ -330,7 +330,7 @@ function ContactPage() {
           <div className="bg-white text-gray-900 rounded-[32px] p-8 sm:p-12 shadow-[0_20px_60px_rgba(0,0,0,0.4)] border border-gray-100 relative overflow-hidden">
             <div className="flex items-center justify-between pb-6 border-b border-gray-100">
               <div>
-                <span className="text-[11px] font-black uppercase tracking-widest text-[#00c853]">
+                <span className="text-[11px] font-black uppercase tracking-widest text-[#059669]">
                   {language === "fr" ? "FORMULAIRE DE CONTACT" : "CONTACT FORM"}
                 </span>
                 <h2 className="mt-1 text-2xl sm:text-3xl font-black text-gray-900 tracking-tight">
@@ -338,13 +338,13 @@ function ContactPage() {
                 </h2>
               </div>
               <div className="hidden sm:flex items-center gap-2 rounded-full border border-gray-200 bg-gray-50 px-3.5 py-1.5 text-xs text-gray-700 font-mono font-bold">
-                <Clock className="size-3.5 text-[#00c853]" /> {language === "fr" ? "Réponse < 15 min" : "Response < 15 min"}
+                <Clock className="size-3.5 text-[#059669]" /> {language === "fr" ? "Réponse < 15 min" : "Response < 15 min"}
               </div>
             </div>
 
             {submitted ? (
               <div className="py-12 text-center space-y-5">
-                <div className="mx-auto flex size-16 items-center justify-center rounded-full bg-emerald-50 border-2 border-[#00c853] text-[#00c853] shadow-lg animate-bounce">
+                <div className="mx-auto flex size-16 items-center justify-center rounded-full bg-emerald-50 border-2 border-[#059669] text-[#059669] shadow-lg animate-bounce">
                   <CheckCircle2 className="size-8" />
                 </div>
                 <h3 className="text-2xl font-black text-gray-900">
@@ -384,7 +384,7 @@ function ContactPage() {
                 <div className="grid gap-6 sm:grid-cols-2">
                   <div className="space-y-2">
                     <label className="block text-xs font-black uppercase tracking-wider text-gray-700">
-                      {t.contact.nameLabel} <span className="text-[#00c853]">*</span>
+                      {t.contact.nameLabel} <span className="text-[#059669]">*</span>
                     </label>
                     <div className="relative">
                       <User className="absolute left-4 top-3.5 size-4 text-gray-400" />
@@ -394,14 +394,14 @@ function ContactPage() {
                         value={formData.fullName}
                         onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
                         placeholder={t.contact.namePlaceholder}
-                        className="w-full rounded-2xl border border-gray-300 bg-gray-50/70 pl-11 pr-4 py-3.5 text-sm text-gray-900 placeholder:text-gray-400 outline-none focus:bg-white focus:border-[#00c853] focus:ring-2 focus:ring-[#00c853]/20 transition-all font-medium"
+                        className="w-full rounded-2xl border border-gray-300 bg-gray-50/70 pl-11 pr-4 py-3.5 text-sm text-gray-900 placeholder:text-gray-400 outline-none focus:bg-white focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all font-medium"
                       />
                     </div>
                   </div>
 
                   <div className="space-y-2">
                     <label className="block text-xs font-black uppercase tracking-wider text-gray-700">
-                      {t.contact.emailLabel} <span className="text-[#00c853]">*</span>
+                      {t.contact.emailLabel} <span className="text-[#059669]">*</span>
                     </label>
                     <div className="relative">
                       <Mail className="absolute left-4 top-3.5 size-4 text-gray-400" />
@@ -411,7 +411,7 @@ function ContactPage() {
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         placeholder={t.contact.emailPlaceholder}
-                        className="w-full rounded-2xl border border-gray-300 bg-gray-50/70 pl-11 pr-4 py-3.5 text-sm text-gray-900 placeholder:text-gray-400 outline-none focus:bg-white focus:border-[#00c853] focus:ring-2 focus:ring-[#00c853]/20 transition-all font-medium"
+                        className="w-full rounded-2xl border border-gray-300 bg-gray-50/70 pl-11 pr-4 py-3.5 text-sm text-gray-900 placeholder:text-gray-400 outline-none focus:bg-white focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all font-medium"
                       />
                     </div>
                   </div>
@@ -420,12 +420,12 @@ function ContactPage() {
                 {/* Subject Selector */}
                 <div className="space-y-2">
                   <label className="block text-xs font-black uppercase tracking-wider text-gray-700">
-                    {t.contact.topicLabel} <span className="text-[#00c853]">*</span>
+                    {t.contact.topicLabel} <span className="text-[#059669]">*</span>
                   </label>
                   <select
                     value={formData.subject}
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                    className="w-full rounded-2xl border border-gray-300 bg-gray-50/70 px-4 py-3.5 text-sm text-gray-900 outline-none focus:bg-white focus:border-[#00c853] focus:ring-2 focus:ring-[#00c853]/20 transition-all cursor-pointer font-medium"
+                    className="w-full rounded-2xl border border-gray-300 bg-gray-50/70 px-4 py-3.5 text-sm text-gray-900 outline-none focus:bg-white focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all cursor-pointer font-medium"
                   >
                     {reasons.map((r) => (
                       <option key={r} value={r} className="bg-white text-gray-900">
@@ -451,7 +451,7 @@ function ContactPage() {
                         value={formData.mt5Account}
                         onChange={(e) => setFormData({ ...formData, mt5Account: e.target.value })}
                         placeholder="Ex. 802194"
-                        className="w-full rounded-2xl border border-gray-300 bg-gray-50/70 pl-11 pr-4 py-3.5 font-mono text-sm text-gray-900 placeholder:text-gray-400 outline-none focus:bg-white focus:border-[#00c853] focus:ring-2 focus:ring-[#00c853]/20 transition-all font-medium"
+                        className="w-full rounded-2xl border border-gray-300 bg-gray-50/70 pl-11 pr-4 py-3.5 font-mono text-sm text-gray-900 placeholder:text-gray-400 outline-none focus:bg-white focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all font-medium"
                       />
                     </div>
                   </div>
@@ -468,7 +468,7 @@ function ContactPage() {
                       value={formData.broker}
                       onChange={(e) => setFormData({ ...formData, broker: e.target.value })}
                       placeholder="Ex. IC Markets, Vantage, Deriv..."
-                      className="w-full rounded-2xl border border-gray-300 bg-gray-50/70 px-4 py-3.5 text-sm text-gray-900 placeholder:text-gray-400 outline-none focus:bg-white focus:border-[#00c853] focus:ring-2 focus:ring-[#00c853]/20 transition-all font-medium"
+                      className="w-full rounded-2xl border border-gray-300 bg-gray-50/70 px-4 py-3.5 text-sm text-gray-900 placeholder:text-gray-400 outline-none focus:bg-white focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all font-medium"
                     />
                   </div>
                 </div>
@@ -476,7 +476,7 @@ function ContactPage() {
                 {/* Message Box */}
                 <div className="space-y-2">
                   <label className="block text-xs font-black uppercase tracking-wider text-gray-700">
-                    {t.contact.messageLabel} <span className="text-[#00c853]">*</span>
+                    {t.contact.messageLabel} <span className="text-[#059669]">*</span>
                   </label>
                   <textarea
                     required
@@ -484,21 +484,21 @@ function ContactPage() {
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     placeholder={t.contact.messagePlaceholder}
-                    className="w-full rounded-2xl border border-gray-300 bg-gray-50/70 p-4 text-sm text-gray-900 placeholder:text-gray-400 outline-none focus:bg-white focus:border-[#00c853] focus:ring-2 focus:ring-[#00c853]/20 transition-all resize-none font-medium"
+                    className="w-full rounded-2xl border border-gray-300 bg-gray-50/70 p-4 text-sm text-gray-900 placeholder:text-gray-400 outline-none focus:bg-white focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all resize-none font-medium"
                   />
                 </div>
 
                 {/* Submit Row */}
                 <div className="pt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <p className="text-xs text-gray-500 flex items-center gap-1.5 font-medium">
-                    <ShieldCheck className="size-4 text-[#00c853]" />{" "}
+                    <ShieldCheck className="size-4 text-[#059669]" />{" "}
                     {language === "fr" ? "Données chiffrées & confidentielles" : "Encrypted & strictly confidential"}
                   </p>
 
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="rounded-2xl bg-[#00c853] hover:bg-[#00b047] text-white px-9 py-4 text-xs font-black uppercase tracking-wider flex items-center justify-center gap-2.5 shadow-lg shadow-[#00c853]/30 hover:scale-105 transition-all cursor-pointer disabled:opacity-50"
+                    className="rounded-2xl bg-[#059669] hover:bg-[#00b047] text-white px-9 py-4 text-xs font-black uppercase tracking-wider flex items-center justify-center gap-2.5 shadow-lg shadow-[#059669]/30 hover:scale-105 transition-all cursor-pointer disabled:opacity-50"
                   >
                     {isSubmitting ? (
                       <>

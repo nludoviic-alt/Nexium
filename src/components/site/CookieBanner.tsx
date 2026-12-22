@@ -70,20 +70,20 @@ export function CookieBanner() {
     <div className="fixed inset-x-0 bottom-0 z-50 p-4 sm:p-6 pointer-events-none">
       <aside
         aria-label="Cookie consent banner"
-        className="pointer-events-auto mx-auto max-w-4xl rounded-[28px] border border-[#00D084]/30 bg-[#070b14]/95 p-6 sm:p-8 backdrop-blur-2xl shadow-[0_20px_60px_rgba(0,0,0,0.8)] animate-in fade-in slide-in-from-bottom-6 duration-500"
+        className="pointer-events-auto mx-auto max-w-4xl rounded-[28px] border border-[#10B981]/30 bg-[#070b14]/95 p-6 sm:p-8 backdrop-blur-2xl shadow-[0_20px_60px_rgba(0,0,0,0.8)] animate-in fade-in slide-in-from-bottom-6 duration-500"
       >
         <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
           <div className="flex items-start gap-4">
-            <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-[#00D084]/10 border border-[#00D084]/30 text-[#00D084] shadow-[0_0_15px_rgba(0,208,132,0.15)]">
+            <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-[#10B981]/10 border border-[#10B981]/30 text-[#10B981] shadow-[0_0_15px_rgba(16,185,129,0.15)]">
               <Cookie className="size-6" />
             </span>
 
             <div>
               <div className="flex items-center gap-2">
-                <span className="text-[10px] font-black uppercase tracking-widest text-[#00D084] font-mono">
+                <span className="text-[10px] font-black uppercase tracking-widest text-[#10B981] font-mono">
                   {language === "fr" ? "GESTION DE LA VIE PRIVÉE & RGPD" : "PRIVACY & GDPR COMPLIANCE"}
                 </span>
-                <span className="size-1.5 rounded-full bg-[#00D084] animate-pulse" />
+                <span className="size-1.5 rounded-full bg-[#10B981] animate-pulse" />
               </div>
 
               <h2 className="mt-1 text-lg sm:text-xl font-black text-white">
@@ -95,7 +95,7 @@ export function CookieBanner() {
               </p>
 
               <div className="mt-3 flex flex-wrap items-center gap-4 text-xs font-bold text-gray-400">
-                <Link to="/cookies" className="text-[#00D084] underline hover:text-white transition-colors">
+                <Link to="/cookies" className="text-[#10B981] underline hover:text-white transition-colors">
                   {t.cookieBanner.cookiePolicyLink}
                 </Link>
                 <span>•</span>
@@ -110,14 +110,14 @@ export function CookieBanner() {
           <div className="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0 w-full sm:w-auto">
             <button
               onClick={handleAcceptAll}
-              className="neon-btn rounded-xl px-6 py-3 text-xs font-black uppercase tracking-wider text-[#021a11] cursor-pointer hover:scale-105 transition-all text-center"
+              className="neon-btn rounded-xl px-6 py-3 text-xs font-black uppercase tracking-wider text-[#031A12] cursor-pointer hover:scale-105 transition-all text-center"
             >
               {t.cookieBanner.acceptAll}
             </button>
 
             <button
               onClick={handleRefuseOptional}
-              className="rounded-xl border border-white/20 bg-white/5 hover:bg-white/10 hover:text-[#00D084] px-5 py-3 text-xs font-bold text-gray-200 transition cursor-pointer text-center"
+              className="rounded-xl border border-white/20 bg-white/5 hover:bg-white/10 hover:text-[#10B981] px-5 py-3 text-xs font-bold text-gray-200 transition cursor-pointer text-center"
             >
               {t.cookieBanner.rejectOptional}
             </button>
@@ -140,7 +140,7 @@ export function CookieBanner() {
               <div className="rounded-2xl border border-white/10 bg-black/40 p-4">
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-black text-white">{t.cookieBanner.necessary}</span>
-                  <span className="text-[10px] font-mono font-bold text-[#00D084] bg-[#00D084]/10 px-2 py-0.5 rounded-full">
+                  <span className="text-[10px] font-mono font-bold text-[#10B981] bg-[#10B981]/10 px-2 py-0.5 rounded-full">
                     {language === "fr" ? "Actif" : "Active"}
                   </span>
                 </div>
@@ -158,7 +158,7 @@ export function CookieBanner() {
                       type="checkbox"
                       checked={preferences.telemetry}
                       onChange={(e) => setPreferences({ ...preferences, telemetry: e.target.checked })}
-                      className="size-4 rounded accent-[#00D084] cursor-pointer"
+                      className="size-4 rounded accent-[#10B981] cursor-pointer"
                     />
                   </div>
                   <p className="mt-2 text-[11px] text-gray-400">
@@ -178,7 +178,7 @@ export function CookieBanner() {
                       type="checkbox"
                       checked={preferences.customization}
                       onChange={(e) => setPreferences({ ...preferences, customization: e.target.checked })}
-                      className="size-4 rounded accent-[#00D084] cursor-pointer"
+                      className="size-4 rounded accent-[#10B981] cursor-pointer"
                     />
                   </div>
                   <p className="mt-2 text-[11px] text-gray-400">
@@ -193,7 +193,7 @@ export function CookieBanner() {
             <div className="flex justify-end pt-2">
               <button
                 onClick={handleSaveCustom}
-                className="neon-btn rounded-xl px-6 py-2.5 text-xs font-black uppercase tracking-wider text-[#021a11] cursor-pointer hover:scale-105 transition-all"
+                className="neon-btn rounded-xl px-6 py-2.5 text-xs font-black uppercase tracking-wider text-[#031A12] cursor-pointer hover:scale-105 transition-all"
               >
                 {t.cookieBanner.save}
               </button>
