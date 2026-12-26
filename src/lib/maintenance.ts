@@ -5,4 +5,4 @@
  * (header, pages publiques, espace client et admin) avec la page Coming Soon,
  * ou à `false` pour réouvrir le site normalement.
  */
-export const MAINTENANCE_MODE = true;
+export const MAINTENANCE_MODE = false;
